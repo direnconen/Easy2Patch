@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Gizli bilgi içeren destek / Confidential support
+    url: https://github.com/direnconen/Easy2Patch/blob/main/SUPPORT.md
+    about: Günlük dosyası, sunucu ya da şirket bilgisi varsa support@easy2patch.com adresine yazın. / Send logs, server or company details to support@easy2patch.com.
+  - name: Yardım belgeleri / Documentation
+    url: https://github.com/direnconen/Easy2Patch/blob/main/docs/README.md
+    about: Kurulum, ayarlar ve sorun giderme. / Installation, settings and troubleshooting.

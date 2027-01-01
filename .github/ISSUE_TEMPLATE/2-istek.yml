@@ -1,0 +1,50 @@
+name: Özellik iste / Request a feature
+description: Yeni bir özellik ya da iyileştirme önerin. / Suggest a new feature or an improvement.
+labels: ["istek", "inceleniyor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Bu kayıt herkese açıktır.** Günlük dosyası, sunucu adı, IP adresi, lisans bilgisi, kişi ya da şirket bilgisi yazmayın; bunları support@easy2patch.com adresine gönderin.
+        **This issue is public.** Do not include log files, server names, IP addresses, license details, personal or company data; send them to support@easy2patch.com.
+  - type: input
+    id: surum
+    attributes:
+      label: Easy2Patch sürümü / version
+      description: Hakkında sayfasında yazar. / Shown on the About page.
+      placeholder: "4.2.0.1421"
+    validations:
+      required: false
+  - type: dropdown
+    id: kanal
+    attributes:
+      label: İlgili bölüm / Area
+      multiple: true
+      options:
+        - SCCM
+        - WSUS
+        - Intune
+        - Raporlar / Reports
+        - Kurulum, yükseltme / Setup, upgrade
+        - Lisans, katalog / License, catalog
+        - Diğer / Other
+    validations:
+      required: true
+  - type: textarea
+    id: ihtiyac
+    attributes:
+      label: Neye ihtiyacınız var? / What do you need?
+      description: Bugün bu işi nasıl yapıyorsunuz? / How do you do this today?
+    validations:
+      required: true
+  - type: textarea
+    id: oneri
+    attributes:
+      label: Öneriniz / Your suggestion
+  - type: checkboxes
+    id: onay
+    attributes:
+      label: Herkese açık kayıt / Public issue
+      options:
+        - label: Günlük, sunucu adı, IP, lisans, kişi ya da şirket bilgisi eklemedim. / I have not included logs, server names, IPs, license, personal or company data.
+          required: true

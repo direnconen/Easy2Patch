@@ -1,0 +1,57 @@
+name: Sorun bildir / Report a problem
+description: Bir şey beklendiği gibi çalışmıyor. / Something does not work as expected.
+labels: ["sorun", "inceleniyor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Bu kayıt herkese açıktır.** Günlük dosyası, sunucu adı, IP adresi, lisans bilgisi, kişi ya da şirket bilgisi yazmayın; bunları support@easy2patch.com adresine gönderin.
+        **This issue is public.** Do not include log files, server names, IP addresses, license details, personal or company data; send them to support@easy2patch.com.
+  - type: input
+    id: surum
+    attributes:
+      label: Easy2Patch sürümü / version
+      description: Hakkında sayfasında yazar. / Shown on the About page.
+      placeholder: "4.2.0.1421"
+    validations:
+      required: true
+  - type: dropdown
+    id: kanal
+    attributes:
+      label: İlgili bölüm / Area
+      multiple: true
+      options:
+        - SCCM
+        - WSUS
+        - Intune
+        - Raporlar / Reports
+        - Kurulum, yükseltme / Setup, upgrade
+        - Lisans, katalog / License, catalog
+        - Diğer / Other
+    validations:
+      required: true
+  - type: textarea
+    id: ne-oldu
+    attributes:
+      label: Ne oldu? / What happened?
+      description: Hangi sayfada, hangi adımlardan sonra? / On which page, after which steps?
+    validations:
+      required: true
+  - type: textarea
+    id: beklenen
+    attributes:
+      label: Ne olmasını bekliyordunuz? / What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: kod
+    attributes:
+      label: Hata ya da olay kodu / Error or event code
+      placeholder: "0x87D00324, E5102"
+  - type: checkboxes
+    id: onay
+    attributes:
+      label: Herkese açık kayıt / Public issue
+      options:
+        - label: Günlük, sunucu adı, IP, lisans, kişi ya da şirket bilgisi eklemedim. / I have not included logs, server names, IPs, license, personal or company data.
+          required: true
