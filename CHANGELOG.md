@@ -2,6 +2,30 @@
 
 En yeni sürüm üstte. / Newest version first.
 
+## 4.2.0.1421 (2027-01-01)
+
+### Türkçe
+
+**İyileştirme**
+
+- MSI ile yükseltmede site önce bakım sayfasına alınıyor ve dosyalar değiştirilmeden önce uygulamanın düzgün kapanması en çok 60 saniye bekleniyor; kurulum bitince uygulama ve zamanlanmış işler kendiliğinden açılıyor.
+- Microsoft’un SCCM konsolu ve WSUS dosyaları artık pakette yer almıyor, sunucudaki kurulu sürümden okunuyor; SCCM kullanıyorsanız güncellemeden önce Easy2Patch sunucusunda Configuration Manager konsolunun kurulu olduğunu denetleyin.
+
+**Düzeltme**
+
+- Yükseltme sırasında eski sürüm kapanırken Windows olay günlüğüne yazılan “Microsoft.Playwright bulunamadı” hatası giderildi; kod düzeltmesi bu sürümden sonraki yükseltmelerde geçerlidir.
+
+### English
+
+**Improvements**
+
+- When upgrading with the MSI, the site first shows a maintenance page and setup waits up to 60 seconds for the application to close properly before it replaces the files; once setup finishes, the application and the scheduled jobs start on their own.
+- Microsoft’s SCCM console and WSUS files are no longer part of the package and are read from the version installed on the server; if you use SCCM, check before upgrading that the Configuration Manager console is installed on the Easy2Patch server.
+
+**Fixes**
+
+- Fixed the “Microsoft.Playwright could not be found” error written to the Windows event log while the old version was closing during an upgrade; the code fix applies to upgrades from this version onwards.
+
 ## 4.2.0.1420 (2027-01-01)
 
 ### Türkçe
