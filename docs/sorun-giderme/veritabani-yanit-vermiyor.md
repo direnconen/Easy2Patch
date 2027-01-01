@@ -1,5 +1,7 @@
 # Veritabanı yanıt vermiyor
 
+[English](../../docs-en/sorun-giderme/veritabani-yanit-vermiyor.md)
+
 Easy2Patch kendi veritabanına (varsayılan adı `Easy2Patch`) ulaşamadığında ya da veritabanı sunucusu aşırı yüklendiğinde arayüz tam sayfa bir durum ekranı gösterir. Bu sayfa belirtiyi tanımayı, nedeni ayırt etmeyi, SQL Server tarafında neye bakılacağını ve kesinti sonrası neleri doğrulayacağınızı anlatır.
 
 ## Belirti

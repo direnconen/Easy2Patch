@@ -1,5 +1,7 @@
 # Erişilmesi gereken adresler
 
+[English](../../docs-en/kurulum/erisilmesi-gereken-adresler.md)
+
 Bu sayfa, Easy2Patch sunucusunun internette erişmesi gereken **bütün** adresleri tek tabloda toplar: adres, port, ne için kullanıldığı, hangi durumda gerektiği ve engellenirse ne olacağı. Vekil (proxy) ya da güvenlik duvarı yöneticisine bu tabloyu verin.
 
 Aynı liste uygulamanın içinde de vardır: **Ayarlar › Genel Ayarlar › [Proxy](../ayarlar/genel-ayarlar/proxy.md) › Erişilmesi gereken adresler**. Ekrandaki liste lisansınıza ve yapılandırdığınız bildirim kanallarına göre oluşur (ör. Intune lisansı yoksa Intune satırları görünmez) ve **Vekili test et** aynı listedeki her adresi dener.

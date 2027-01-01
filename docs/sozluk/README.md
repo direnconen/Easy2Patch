@@ -1,5 +1,7 @@
 # Sözlük
 
+[English](../../docs-en/sozluk/README.md)
+
 Easy2Patch ekranlarında ve bu kılavuzda geçen terimlerin kısa tanımları.
 
 > [!NOTE]

@@ -1,5 +1,7 @@
 # Kartlarda ve listelerde veri durumları
 
+[English](../../docs-en/sorun-giderme/veri-durumlari.md)
+
 Panel kartları, kanal sayfalarının ürün listeleri, CVE, raporlar, ortam skoru ve ayar ekranları veriyi dört durumdan biriyle gösterir. Ekrandaki görünüm, verinin gerçekten boş mu yoksa okunamadı mı olduğunu ayırt eder.
 
 | Durum | Ekranda | Anlamı | Yapılacak |

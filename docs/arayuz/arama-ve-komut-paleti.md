@@ -1,5 +1,7 @@
 # Arama ve komut paleti
 
+[English](../../docs-en/arayuz/arama-ve-komut-paleti.md)
+
 Komut paleti, Easy2Patch'te aradığınız her şeye tek bir kutudan ulaşmanızı sağlar: ürünler, CVE kayıtları, cihazlar, kayıtlar, raporlar, sayfalar ve sık kullanılan işlemler.
 
 ![Komut paletinde ürün ve rapor araması](../.gitbook/assets/komut-paleti.png)

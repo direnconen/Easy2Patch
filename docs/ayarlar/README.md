@@ -1,5 +1,7 @@
 # Ayarlar
 
+[English](../../docs-en/ayarlar/README.md)
+
 **Ayarlar** menüsü Easy2Patch'in tüm yapılandırmasını gruplar hâlinde toplar. **Ayarlar** başlığına tıkladığınızda açılan ana sayfada her grup bir başlık altında kartlar olarak listelenir; her kartta sayfanın kısa açıklaması ve gerekiyorsa gerektirdiği lisans yazar. Yalnız rolünüzün erişebildiği ve lisansınızın kapsadığı sayfalar görünür.
 
 ![Ayarlar ana sayfası](../.gitbook/assets/ayarlar.png)

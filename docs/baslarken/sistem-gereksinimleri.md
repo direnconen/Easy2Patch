@@ -1,5 +1,7 @@
 # Sistem gereksinimleri
 
+[English](../../docs-en/baslarken/sistem-gereksinimleri.md)
+
 Easy2Patch tek bir Windows sunucusuna kurulur. Web arayüzü ve sunucu uygulaması IIS'te, zamanlanmış işleri yürüten zamanlayıcı da aynı uygulamanın içinde çalışır; ayrı bir Windows servisi kurulmaz. Veritabanı yerel ya da uzak bir SQL Server'da olabilir.
 
 ## Sunucu
@@ -11,6 +13,7 @@ Easy2Patch tek bir Windows sunucusuna kurulur. Web arayüzü ve sunucu uygulamas
 | Zamanlanmış işler | Zamanlayıcı web uygulamasının içinde çalışır. Uygulama havuzu **AlwaysRunning**, boşta kalma **0**, aralık tabanlı geri dönüşüm **kapalı** (günde bir kez gece belirli saatte geri dönüşüm olabilir) olmalı; uygulamada **ön yükleme** açık olmalı ve Windows özelliği **Application Initialization** kurulu olmalıdır. Ayrıntı ve kopyala-yapıştır betikler: [Kurulum ön koşulları — PowerShell betikleri](../kurulum/on-kosullar-powershell.md). Eski bir `Easy2PatchWorker` servisi varsa durdurulup devre dışı bırakılmalıdır. |
 | Çalışma zamanı | **ASP.NET Core 10.0 Runtime – Windows Hosting Bundle**. IIS kurulduktan **sonra** kurulmalıdır; önce kurulduysa Onar seçeneğiyle yeniden çalıştırın. |
 | SCCM/WSUS yardımcısı için | **.NET Framework 4.7.2** veya üstü (Windows Server 2019 ve sonrasında yerleşik olarak bulunur). |
+| SCCM konsolu | SCCM kullanılacaksa Easy2Patch sunucusunda **Configuration Manager konsolu** kurulu olmalıdır. Konsolun dosyaları Easy2Patch paketinde bulunmaz; kurulu konsoldan okunur. Yalnız WSUS ya da yalnız Intune kullanılıyorsa gerekmez. |
 | WSUS yönetim bileşeni | Easy2Patch sunucusu WSUS sunucusu değilse **WSUS yönetim API'si** özelliği (UpdateServices-API) kurulmalıdır. |
 | Microsoft Edge | Raporların PDF ve PNG olarak dışa aktarılması ve dışa aktarılan belgelerdeki grafik görüntüleri için sunucuda kurulu olmalıdır. Kurulu değilse bu biçimler üretilemez ya da grafikler belgede yer almaz. |
 | Sunucu sertifikası | Yerel bilgisayar **Kişisel** deposunda, özel anahtarlı, "Sunucu Kimlik Doğrulaması" kullanım amaçlı ve kullanıcıların tarayıcıya yazacağı adı (SAN) içeren bir sertifika. |

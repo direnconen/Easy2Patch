@@ -1,5 +1,7 @@
 # Açık kapatma
 
+[English](../../docs-en/panel/acik-kapatma.md)
+
 Bu kart, bilinen açığı olan eski sürüm kurulumlarının sayısını ve seçilen dönemde ne kadarının kapatıldığını gösterir. Kartın sağ üstündeki **Dönem** seçicisiyle **30 gün**, **90 gün** (varsayılan), **180 gün** veya **1 yıl** seçebilirsiniz.
 
 ## Göstergeler

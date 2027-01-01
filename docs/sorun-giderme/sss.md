@@ -1,5 +1,7 @@
 # Sık sorulan sorular
 
+[English](../../docs-en/sorun-giderme/sss.md)
+
 ## Yayın ve plan
 
 **Bir ürünü plana eklemek onu hemen yayınlar mı?**

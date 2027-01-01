@@ -1,5 +1,7 @@
 # WSUS'ta eski sürümleri kapatma
 
+[English](../../docs-en/yazilim-yonetimi/wsus-eski-surumler.md)
+
 Bir ürünün yeni sürümü WSUS'a yayınlandığında, önceki sürümler WSUS'ta "canlı" kalabilir: yerine geçilmemiş, süresi dolmamış ve reddedilmemiş oldukları için istemcilere hâlâ sunulabilirler. **Güncellemeler (WSUS)** kanalında ürün ayrıntısındaki **Yerini aldığı eski sürümler** bölümü bu sürümleri gösterir ve kapatmanızı sağlar.
 
 ## Eski sürümlerin durumu

@@ -1,5 +1,7 @@
 # Proxy
 
+[English](../../../docs-en/ayarlar/genel-ayarlar/proxy.md)
+
 **Ayarlar › Genel Ayarlar › Proxy** sayfası, Easy2Patch'in internete giden **bütün** bağlantılarının hangi vekil sunucu (proxy) üzerinden gideceğini belirler. Kurumunuzda internete doğrudan çıkış yoksa bu sayfayı lisansı etkinleştirmeden önce doldurun ve **Vekili test et** ile denetleyin.
 
 ![Proxy ayarları](../../.gitbook/assets/ayarlar-proxy.png)

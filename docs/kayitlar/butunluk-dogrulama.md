@@ -1,5 +1,7 @@
 # Bütünlük doğrulama ve imzalı dışa aktarma
 
+[English](../../docs-en/kayitlar/butunluk-dogrulama.md)
+
 Easy2Patch denetim kayıtlarının sonradan değiştirilmediğini veya silinmediğini kanıtlayabilmeniz için kayıtları bir **hash zinciri** olarak tutar ve zinciri düzenli olarak **mühürler**.
 
 ## Nasıl çalışır?

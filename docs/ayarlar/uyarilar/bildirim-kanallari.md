@@ -1,5 +1,7 @@
 # Bildirim kanalları
 
+[English](../../../docs-en/ayarlar/uyarilar/bildirim-kanallari.md)
+
 **Ayarlar › Uyarılar › Bildirim Kanalları** sayfası, uyarı kurallarının ve zamanlanmış raporların kullandığı e-posta sunucularını, Teams web kancalarını ve alıcı listelerini tanımlar; gönderilen iletilerin akıbetini de **Teslim geçmişi** bölümünde gösterir. Sayfa dört bölümden oluşur.
 
 ![Bildirim kanalları sayfası](../../.gitbook/assets/ayarlar-bildirim-kanallari.png)

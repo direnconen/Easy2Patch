@@ -1,5 +1,7 @@
 # Yayın penceresi ve kanal kilidi
 
+[English](../../docs-en/yazilim-yonetimi/yayin-penceresi-ve-kilit.md)
+
 ## Yayın penceresi
 
 **Şimdi yayınla**, **Şimdi yayınla ve dağıt**, **Yeniden gönder** ve **Planı şimdi çalıştır** işlemleri bir yayın penceresi açar. Başlattıktan sonra pencerede şunlar gösterilir:

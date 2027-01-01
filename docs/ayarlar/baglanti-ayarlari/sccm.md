@@ -1,5 +1,7 @@
 # SCCM
 
+[English](../../../docs-en/ayarlar/baglanti-ayarlari/sccm.md)
+
 **Ayarlar › Bağlantı Ayarları › SCCM** sayfası Easy2Patch'in Configuration Manager'a nasıl bağlanacağını tanımlar. Bu sayfa **Advanced**, **Enterprise** ve **Demo** lisanslarında görünür.
 
 ![SCCM bağlantı ayarları](../../.gitbook/assets/ayarlar-sccm.png)
@@ -26,6 +28,8 @@ SCCM işlemlerini yapan hesabın (tümleşikte Easy2Patch hizmet hesabı, aksi h
 * WMI `root\SMS` ad alanında uzaktan etkinleştirme ve DCOM uzaktan başlatma / etkinleştirme izinlerine sahip olması gerekir.
 
 Ağda SMS Provider'a 135/TCP ve dinamik RPC portları açık olmalıdır.
+
+Easy2Patch sunucusunda **Configuration Manager konsolu** kurulu olmalıdır: [SCCM konsolu](../../sorun-giderme/sccm-wsus-yardimcisi.md#sccm-konsolu).
 
 ## API adresi neden var?
 

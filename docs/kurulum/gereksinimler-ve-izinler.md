@@ -1,5 +1,7 @@
 # Gereksinimler ve izinler
 
+[English](../../docs-en/kurulum/gereksinimler-ve-izinler.md)
+
 Bu sayfa, Easy2Patch'in **çalışırken** ihtiyaç duyduğu izinleri, hesapları, klasörleri, kayıt defteri anahtarlarını, sertifikaları, veritabanı haklarını ve ağ erişimlerini tek yerde toplar. Her satır şunu söyler: gereksinim nedir, karşılanmazsa hangi özellik bozulur, hangi belirtiyi (olay numarası) görürsünüz ve nasıl denetlenir ya da verilir.
 
 Kurulum programı bu izinlerin çoğunu verir. Kurulumu elle yaptıysanız, hesabı sonradan değiştirdiyseniz ya da bir olay günlüğünde "izin verin" önerisi gördüyseniz bu sayfayı kullanın. Hepsini birden denetlemek için [Kurulum ön koşulları — PowerShell betikleri](on-kosullar-powershell.md) sayfasındaki [denetim betiğini](on-kosullar-powershell.md#7-denetim-betiği-salt-okunur) çalıştırın; betik hiçbir şeyi değiştirmez.
@@ -165,7 +167,7 @@ Hesap, Easy2Patch'in SCCM veritabanına bağlandığı hesaptır (Windows kimli�
 | Havuz kimliğinin ConfigMgr'de uygun **güvenlik rolü** (ör. Full Administrator ya da uygulama ve güncelleme yönetimi kapsamı) | Uygulama oluşturma, dağıtım, envanter | SCCM işlemleri reddedilir; olay **5801** (bağlantı testi başarısız) | Configuration Manager konsolu › Yönetim › Güvenlik › Yönetim kullanıcıları |
 | SMS Provider sunucusunda **SMS Admins** grubu üyeliği; WMI `root\SMS` uzak etkinleştirme; DCOM uzaktan başlatma/etkinleştirme | SCCM'e WMI üzerinden erişim | Olay 5801 / 3824 (hedef bağlantısı kurulamadı) | SMS Provider sunucusunda `Get-LocalGroupMember "SMS Admins"`; `wmimgmt.msc` güvenlik |
 | SMS Provider'a **135/TCP** ve dinamik RPC portları (49152–65535) | WMI / DCOM | Bağlantı zaman aşımı | `Test-NetConnection SMSSERVER -Port 135` |
-| Bu sunucuda **Configuration Manager konsolu** kurulu (SCCM kullanılıyorsa) | SCCM yönetim derlemeleri | Olay **3823** (SCCM konsolu kurulu değil), **5823** (konsol derlemesi bulunamadı) | Konsolu kurun ya da onarın |
+| Bu sunucuda **Configuration Manager konsolu** kurulu (SCCM kullanılıyorsa) | SCCM yönetim derlemeleri; pakette bulunmaz, kurulu konsoldan okunur | Olay **3823** (SCCM konsolu kurulu değil), **5823** (konsol derlemesi bulunamadı) | Konsolu kurun ya da onarın. Konsol Easy2Patch'ten sonra kurulduysa `sccm-console.ps1` betiğini çalıştırın ([SCCM konsolu](../sorun-giderme/sccm-wsus-yardimcisi.md#sccm-konsolu)) |
 | Halkalı dağıtımda "önceki halkaları hariç tut" açıksa (varsayılan) SCCM güvenlik rolünde **Collection: Read, Create, Modify**; konsol klasörü için ayrıca **Modify Folder** ve **Move Object**; koleksiyon kapsamında **All Systems** | Halka yardımcı koleksiyonlarının (`E2P Ring · …`) oluşturulması, eşitlenmesi ve **Device Collections › Easy2Patch Rings** klasöründe tutulması | Create / Modify yoksa olay **4528** ve halka kendi koleksiyonlarına dağıtılır; klasör yetkisi yoksa koleksiyon kökte kalır | [Halkalar arası çakışma](../yazilim-yonetimi/halka-cakismasi.md#sccm-hesabına-gereken-yetkiler) |
 | SCCM uygulama dağıtımı ayarlarında: erişilebilir **UNC içerik klasörü**, en az bir **dağıtım noktası**, hedef **koleksiyonlar** | Yayın ve dağıtım | Olay **3204**, **5101/5102**; öneri "UNC yolu belirleyin / dağıtım noktası seçin / hedef koleksiyon belirleyin" | Ayarlar › Dağıtım Ayarları › Uygulama |
 | İçerik paylaşımı yazma izni | Bkz. [Klasörler](#2-klasörler-ve-dosyalar) | Yayın hatası | — |

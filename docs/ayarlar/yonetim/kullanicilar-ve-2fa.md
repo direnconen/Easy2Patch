@@ -1,5 +1,7 @@
 # Kullanıcılar ve 2FA
 
+[English](../../../docs-en/ayarlar/yonetim/kullanicilar-ve-2fa.md)
+
 **Ayarlar › Yönetim › Kullanıcılar ve 2FA** sayfası Easy2Patch'e en az bir kez giriş yapmış kullanıcıları listeler: 2FA kaydı, kilit durumu, son giriş ve açık oturumlar. Buradan 2FA sıfırlanır, kilit açılır ve oturumlar sonlandırılır. İşlemler yalnız **Administrator** ve **Root** rollerinde görünür; diğer yetkili roller listeyi yalnız görüntüler.
 
 > [!NOTE]

@@ -1,5 +1,7 @@
 # Yazılım Yönetimi
 
+[English](../../docs-en/yazilim-yonetimi/README.md)
+
 **Yazılım Yönetimi** menüsünde her yayın hedefi için bir kanal sayfası bulunur. Dört kanal da aynı sayfa düzenini kullanır; farkları kanal sayfalarında anlatılır.
 
 | Kanal | Hedef | Lisans | Sayfa |

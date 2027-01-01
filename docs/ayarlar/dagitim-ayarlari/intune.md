@@ -1,5 +1,7 @@
 # Intune dağıtımı
 
+[English](../../../docs-en/ayarlar/dagitim-ayarlari/intune.md)
+
 **Ayarlar › Dağıtım Ayarları › Intune** sayfası, Intune'a yayınlanan Win32 uygulamalarının nasıl atanacağını belirler. Ayarlar hem **Intune Uygulamaları** hem **Intune Güncellemeleri** kanalında geçerlidir. Değerler varsayılandır; ürün bazında **Özel ayarlar** ile değiştirilebilir. Bu sayfa **Enterprise** ve **Demo** lisanslarında görünür.
 
 ![Intune dağıtımı ayarları](../../.gitbook/assets/ayarlar-intune-dagitim.png)

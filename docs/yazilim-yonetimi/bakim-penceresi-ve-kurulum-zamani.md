@@ -1,5 +1,7 @@
 # Bakım penceresi ve kurulum zamanı
 
+[English](../../docs-en/yazilim-yonetimi/bakim-penceresi-ve-kurulum-zamani.md)
+
 Bu sayfa, bir uygulamanın ya da güncellemenin cihaza **ne zaman** kurulduğunu belirleyen pencereleri anlatır: SCCM'in **bakım penceresi** ile Easy2Patch'in **halka açma** ve **kurulum** pencereleri. Bu pencereler farklı işler yapar ve birlikte çalışır.
 
 > [!NOTE]

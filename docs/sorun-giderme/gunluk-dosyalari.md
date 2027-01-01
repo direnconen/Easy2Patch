@@ -1,5 +1,7 @@
 # Günlük dosyalarının yeri
 
+[English](../../docs-en/sorun-giderme/gunluk-dosyalari.md)
+
 ## Klasör
 
 Günlük dosyaları varsayılan olarak Easy2Patch site klasöründeki **`Logs`** alt klasörüne yazılır (IIS Yöneticisi'nde `Easy2Patch` sitesinin fiziksel yolunun altındaki `Logs` klasörü). Klasör **Ayarlar › Günlük ve Entegrasyonlar › Günlük ayarları › Günlük klasörü** alanından değiştirilebilir ([Günlük ayarları](../ayarlar/gunluk-ve-entegrasyonlar/gunluk-ayarlari.md)). Web uygulaması ve Easy2Patch servisi aynı klasörü kullanır, ancak her biri kendi dosyalarına yazar.

@@ -1,5 +1,7 @@
 # Hakkında
 
+[English](../../docs-en/arayuz/hakkinda.md)
+
 **Hakkında** sayfası kurulumunuzun özetini gösterir: sürümler, bileşenlerin durumu, katalog durumu, lisans ve destek bilgileri. Bir sorunu bildirmeden önce ilk bakılacak yer burasıdır.
 
 ## Sürüm bilgileri

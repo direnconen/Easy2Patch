@@ -1,5 +1,7 @@
 # Dağıtım durumu
 
+[English](../../docs-en/yazilim-yonetimi/dagitim-durumu.md)
+
 Bir ürünün bir kanaldaki dağıtımının cihazlardaki sonucunu gösteren sayfa: hangi cihazda kuruldu, hangisinde sürüyor, hangisinde hata verdi ve hatanın olası nedeni ne. Sayfa yalnız izleme içindir; SCCM'e ya da Intune'a hiçbir şey yazmaz.
 
 ## Sayfayı açma

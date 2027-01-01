@@ -1,5 +1,7 @@
 # Giriş (Captcha / 2FA)
 
+[English](../../../docs-en/ayarlar/genel-ayarlar/giris-ve-2fa.md)
+
 **Ayarlar › Genel Ayarlar › Giriş (Captcha / 2FA)** sayfası oturum açmayı güvenli hâle getiren ayarları içerir: iki adımlı doğrulama, captcha, hesap kilitleme, oturum süreleri ve yerleşik yerel hesap. Hesap kilitleme ve oturum alanları önceden **Genel** sayfasındaydı; artık yalnız bu sayfadadır, değerleri korunur ve ayar dışa / içe aktarma dosyasının biçimi değişmez.
 
 Sayfa `settings.login.view` ile görüntülenir, `settings.login.write` ile değiştirilir. Root bu sayfayı görür ve değiştirir ([Root hesabı](../../arayuz/roller-ve-gorunurluk.md#root-hesabı)).

@@ -1,5 +1,7 @@
 # Microsoft 365 ve Teams ayarları
 
+[English](../../../docs-en/ayarlar/uyarilar/microsoft-365-ve-teams.md)
+
 Bu sayfa, Easy2Patch'in bir Microsoft 365 posta kutusundan e-posta göndermesi ve Teams kanallarına bildirim iletmesi için Microsoft 365 ve Entra ID tarafında yapılacak ayarları anlatır. Easy2Patch'teki alanların açıklaması için [Bildirim kanalları](bildirim-kanallari.md) sayfasına bakın.
 
 ## Hangi yöntemi seçmeli?

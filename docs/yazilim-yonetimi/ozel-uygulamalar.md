@@ -1,5 +1,7 @@
 # Özel uygulamalar
 
+[English](../../docs-en/yazilim-yonetimi/ozel-uygulamalar.md)
+
 Katalogda bulunmayan bir uygulamayı (kurum içi bir araç, sektörünüze özel bir yazılım, bir betik paketi) Easy2Patch'e **özel uygulama** olarak ekleyebilirsiniz. Özel uygulamalar katalog ürünleri gibi listelenir, plana eklenir, yayınlanır ve dağıtılır.
 
 ![Yeni özel uygulama sihirbazının Kaynak adımı](../.gitbook/assets/yazilim-ozel-uygulama.png)

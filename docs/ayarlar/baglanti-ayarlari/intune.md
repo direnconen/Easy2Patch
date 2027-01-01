@@ -1,5 +1,7 @@
 # Intune
 
+[English](../../../docs-en/ayarlar/baglanti-ayarlari/intune.md)
+
 **Ayarlar › Bağlantı Ayarları › Intune** sayfası, Easy2Patch'in Microsoft Intune kiracınıza bir Entra ID uygulama kaydıyla bağlanmasını sağlar. Bu sayfa **Enterprise** ve **Demo** lisanslarında görünür.
 
 ![Intune bağlantı ayarları](../../.gitbook/assets/ayarlar-intune-baglanti.png)

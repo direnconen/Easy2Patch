@@ -1,5 +1,7 @@
 # Halkalı yayın
 
+[English](../../../docs-en/ayarlar/dagitim-ayarlari/halkali-yayin.md)
+
 Halkalı yayının ayarları üç yerden gelir: kanalın **genel dağıtım ayarları** (Uygulama ve Intune sayfaları), **halka seti** ve halkaları (**Yazılım Yönetimi › Halkalı dağıtım › Halka setleri**) ve ürüne özel ayarlar (**Ürün atamaları**). Bu sayfa değerlerin hangi sırayla çözüldüğünü, pencerelerin nasıl çalıştığını ve halka başına dağıtım ayarlarını anlatır. Kavramlar için [Halkalı dağıtım](../../yazilim-yonetimi/halkalar.md) sayfasına bakın.
 
 ## Ayarların çözümleme sırası

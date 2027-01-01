@@ -1,5 +1,7 @@
 # Görevler
 
+[English](../../docs-en/kayitlar/gorevler.md)
+
 **Kayıtlar › Görevler** sekmesi Easy2Patch servisinin yürüttüğü zamanlanmış görevleri ve her görevin çalışma geçmişini gösterir.
 
 ![Kayıtlar sayfasının Görevler sekmesi](../.gitbook/assets/kayitlar-gorevler.png)

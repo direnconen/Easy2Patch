@@ -1,5 +1,7 @@
 # Kanal durumu nasıl okunur
 
+[English](../../docs-en/yazilim-yonetimi/kanal-durumu.md)
+
 Bir yazılım kanalı sayfasının (Uygulamalar (SCCM), Güncellemeler (WSUS), Intune Uygulamaları, Intune Güncellemeleri) üstündeki **durum kartı** ve **plan şeridi**, sayfa açılır açılmaz görünür. Ağır hesaplar (ürün sayıları, süzgeç listeleri) ayrı ve paralel okunur; üst bölüm onları beklemez.
 
 ## Sayfa açılırken ne görürsünüz

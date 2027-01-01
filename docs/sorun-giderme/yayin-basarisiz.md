@@ -1,5 +1,7 @@
 # Yayın başarısız oluyor
 
+[English](../../docs-en/sorun-giderme/yayin-basarisiz.md)
+
 Bir ürünün durumu **Başarısız** olduğunda nedeni üç yerde görebilirsiniz:
 
 * ürün satırında durumun üzerine gelince görünen son ileti,

@@ -1,5 +1,7 @@
 # Lisans türleri ve kapsadıkları
 
+[English](../../docs-en/baslarken/lisans-turleri.md)
+
 Easy2Patch'te görebildiğiniz her ekran, kart, rapor ve menü öğesi lisansınıza göre belirlenir. Lisansınızın kapsamadığı bir özellik **gizlenir**; pasif bir düğme olarak beklemez. Aynı kural sunucuda da uygulanır: lisans dışı bir işlem, arayüz dışından denense bile reddedilir.
 
 ## Lisans türleri

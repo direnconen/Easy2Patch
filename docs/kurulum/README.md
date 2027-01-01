@@ -1,5 +1,7 @@
 # Kurulum ve yükseltme
 
+[English](../../docs-en/kurulum/README.md)
+
 Easy2Patch 4.2 tek bir site klasörü olarak teslim edilir ve Easy2Patch kurulum programıyla IIS'e kurulur. Kurulumdan sonra **kurulum sihirbazı** IIS sitesini, veritabanını, Active Directory bağlantısını, `root` parolasını ve yöneticileri ayarlar. Veritabanı ayrı bir betik çalıştırmadan oluşturulur ya da yükseltilir; mevcut verileriniz korunur.
 
 | Sayfa | İçerik |

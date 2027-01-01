@@ -1,5 +1,7 @@
 # Liste ve filtreler
 
+[English](../../docs-en/yazilim-yonetimi/liste-ve-filtreler.md)
+
 Her kanal sayfasındaki ürün listesi, katalogdaki ürünleri (ve varsa özel uygulamalarınızı) kanalın hedefine göre gösterir. Liste varsayılan olarak ürün adına göre, sayfa başına 25 satır gösterir.
 
 ![Bir ürün satırının işlem menüsü](../.gitbook/assets/yazilim-satir-menusu.png)

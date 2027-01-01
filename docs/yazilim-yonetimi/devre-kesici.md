@@ -1,5 +1,7 @@
 # Devre kesici ve durdurma
 
+[English](../../docs-en/yazilim-yonetimi/devre-kesici.md)
+
 Halkalı dağıtımda hatalı giden bir sürümün yayılmasını üç mekanizma durdurur: **devre kesici**, **beklenmeyen yayılım koruması** ve elle verilen **acil durdurma**. Üçü de ilerlemeyi dondurur ve ilgili dağıtımları kapatır. Durdurma kendiliğinden kalkmaz: devre kesici ve beklenmeyen yayılım durdurması onaylı sürdürme talebiyle, acil durdurma tek tıkla çıkışla kalkar.
 
 Durum her zaman **Halkalı dağıtım** sayfasının üstündeki durdurma çubuğunda görünür. Genel ya da ürün acil durdurması etkinken her sayfanın üstünde de bir durum şeridi çıkar.

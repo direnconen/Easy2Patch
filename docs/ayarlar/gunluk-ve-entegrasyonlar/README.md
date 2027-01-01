@@ -1,5 +1,7 @@
 # Günlük ve Entegrasyonlar
 
+[English](../../../docs-en/ayarlar/gunluk-ve-entegrasyonlar/README.md)
+
 **Ayarlar › Günlük ve Entegrasyonlar** grubu, Easy2Patch'in olaylarını ve günlüklerini nereye, hangi ayrıntıda ve hangi dilde yazacağını belirler.
 
 | Sayfa | Ne ayarlanır |

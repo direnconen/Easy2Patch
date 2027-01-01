@@ -1,5 +1,7 @@
 # Eski (v1) API uçları kaldırıldı
 
+[English](../../docs-en/sorun-giderme/eski-api-kaldirildi.md)
+
 Easy2Patch'in eski (v1) programlama arayüzü kapatılmıştır. Bu sayfa, bir betik, entegrasyon ya da elle yazılmış bir istek `410 Gone` ve `endpoint_removed` koduyla yanıtlandığında ne yapacağınızı anlatır. Easy2Patch arayüzü (web uygulaması) yalnız yeni arayüzü (`/api/v2/…`) kullanır; arayüzü kullanan hiç kimse bu değişiklikten etkilenmez.
 
 ## Belirti

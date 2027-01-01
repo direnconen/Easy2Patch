@@ -1,5 +1,7 @@
 # Yayın kayıtları
 
+[English](../../docs-en/kayitlar/yayin-kayitlari.md)
+
 **Kayıtlar › Yayın** sekmesi her yayın çalışmasını bir **yayın bileti** olarak gösterir. Bir bilet; elle başlatılan bir yayını, bir planın çalışmasını, yeniden göndermeyi, süre doldurmayı veya kaldırmayı temsil eder.
 
 ## Yayın biletleri

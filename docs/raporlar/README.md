@@ -1,5 +1,7 @@
 # Raporlar
 
+[English](../../docs-en/raporlar/README.md)
+
 **Raporlar** menüsü, SCCM ve WSUS veritabanlarınızdan ve Easy2Patch kataloğundan üretilen hazır raporları sunar: yönetici özetleri, uyumluluk, operasyon, envanter ve üçüncü parti güncelleme raporları. Raporlar etkileşimlidir: bir sayıya veya grafiğe tıklayarak ayrıntıya inebilir, filtreleri değiştirip yeniden çalıştırabilir, sonucu dışa aktarabilir ya da düzenli olarak e-posta ve Teams ile gönderilecek şekilde zamanlayabilirsiniz.
 
 | Sayfa | İçerik |

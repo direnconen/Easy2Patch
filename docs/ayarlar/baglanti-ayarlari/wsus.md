@@ -1,5 +1,7 @@
 # WSUS
 
+[English](../../../docs-en/ayarlar/baglanti-ayarlari/wsus.md)
+
 **Ayarlar › Bağlantı Ayarları › WSUS** sayfası Easy2Patch'in güncellemeleri yayınlayacağı WSUS sunucusunu tanımlar. SCCM ortamında bu sunucu, yazılım güncelleştirme noktası (SUP) rolünü taşıyan WSUS sunucusudur.
 
 ![WSUS bağlantı ayarları](../../.gitbook/assets/ayarlar-wsus.png)

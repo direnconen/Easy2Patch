@@ -1,5 +1,7 @@
 # 3. parti yama uyumu
 
+[English](../../docs-en/panel/ucuncu-parti-guncellik.md)
+
 Bu kart, envanterinizdeki üçüncü parti kurulumların ne kadarının kataloğun **son sürümünde** olduğunu gösterir.
 
 ## Envanter kaynağı

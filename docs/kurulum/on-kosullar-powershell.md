@@ -1,5 +1,7 @@
 # Kurulum ön koşulları — PowerShell betikleri
 
+[English](../../docs-en/kurulum/on-kosullar-powershell.md)
+
 Bu sayfa, Easy2Patch sunucusunda IIS ve rapor dışa aktarma ön koşullarını elle ya da kurulum programı olmadan hazırlamak isteyenler içindir. Betikleri **yönetici olarak açılmış PowerShell** penceresinde (Windows PowerShell 5.1 ya da PowerShell 7) çalıştırın. Hepsi:
 
 * **tekrar çalıştırılabilir** (idempotent): zaten doğru olan ayara dokunmaz, ikinci çalıştırmada aynı sonucu verir;

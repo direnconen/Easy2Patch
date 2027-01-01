@@ -1,5 +1,7 @@
 # Intune Uygulamaları
 
+[English](../../docs-en/yazilim-yonetimi/intune-uygulamalari.md)
+
 **Yazılım Yönetimi › Intune Uygulamaları** kanalı, katalogdaki üçüncü parti uygulamaları Microsoft Intune'a **Win32 uygulaması** olarak yükler ve isterseniz Entra ID gruplarına atar. Bu kanal **Enterprise** ve **Demo** lisanslarında görünür.
 
 ![Intune Uygulamaları sayfası](../.gitbook/assets/yazilim-intune-uygulamalari.png)

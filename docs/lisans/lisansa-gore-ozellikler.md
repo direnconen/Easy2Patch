@@ -1,5 +1,7 @@
 # Lisansa göre görünen özellikler
 
+[English](../../docs-en/lisans/lisansa-gore-ozellikler.md)
+
 Lisans türünüz, Easy2Patch'te hangi menülerin, sayfaların, kartların, raporların ve zamanlanmış görevlerin çalışacağını belirler. Lisansın kapsamadığı özellikler **gizlenir**; sunucu da aynı kuralı uygular ve lisans dışı işlemleri reddeder.
 
 | Özellik | Free | Standard | Advanced | Enterprise / Demo |

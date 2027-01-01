@@ -1,5 +1,7 @@
 # Genel Ayarlar
 
+[English](../../../docs-en/ayarlar/genel-ayarlar/README.md)
+
 **Ayarlar › Genel Ayarlar** grubu Easy2Patch'in temel çalışma ayarlarını içerir.
 
 | Sayfa | Ne ayarlanır |

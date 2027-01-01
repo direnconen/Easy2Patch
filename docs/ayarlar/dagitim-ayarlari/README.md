@@ -1,5 +1,7 @@
 # Dağıtım Ayarları
 
+[English](../../../docs-en/ayarlar/dagitim-ayarlari/README.md)
+
 **Ayarlar › Dağıtım Ayarları** grubu, yayınlanan ürünlerin hedef sistemlerde nasıl oluşturulacağını ve dağıtılacağını belirleyen **varsayılan** değerleri içerir. Bu değerler, ürün düzeyinde **Özel ayarlar** ile tek tek ürünler için değiştirilebilir ([Özel ayarlar](../../yazilim-yonetimi/ozel-ayarlar.md)).
 
 | Sayfa | Kanal | Lisans | Ne ayarlanır |

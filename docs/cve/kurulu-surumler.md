@@ -1,5 +1,7 @@
 # Kurulu sürümler
 
+[English](../../docs-en/cve/kurulu-surumler.md)
+
 **CVE › Kurulu sürümler** sekmesi, bir açığın yalnız ürün hattını değil, **ortamınızda kurulu olan sürümleri** gerçekten etkileyip etkilemediğini gösterir. Her ürün için kurulu sürümlerde açık kalan CVE'ler, aktif sömürülen açıklar (KEV) ve yayındaki sürüme güncellemenin kapatacağı açıklar listelenir.
 
 ## Ön koşul: lisans ve kurulu sürüm değerlendirmesi

@@ -1,5 +1,7 @@
 # Halkalı dağıtım
 
+[English](../../docs-en/yazilim-yonetimi/halkalar.md)
+
 **Yazılım Yönetimi › Halkalı dağıtım** sayfası, bir ürünün yeni sürümlerini tüm cihazlara aynı anda göndermek yerine önce küçük bir cihaz grubuna, ölçülen sonuca göre sonra sıradaki gruplara dağıtır. Her gruba **halka** denir. Bir halka ancak önceki halkanın sonucu geçiş şartlarını sağlayınca açılır; hata oranı eşiği aşarsa **devre kesici** dağıtımı durdurur ([Devre kesici ve durdurma](devre-kesici.md)).
 
 Halkalı dağıtım, ürün bazında açılır. Halkaya alınmamış ürünlerin yayını değişmez.

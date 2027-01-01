@@ -1,5 +1,7 @@
 # Özel ayarlar
 
+[English](../../docs-en/yazilim-yonetimi/ozel-ayarlar.md)
+
 **Özel ayarlar**, tek bir ürün için genel dağıtım ayarlarının yerine geçen değerler tanımlamanızı sağlar. Örneğin bir ürünün kurulum komutuna ek bir parametre eklemek, yalnız o ürünü farklı bir koleksiyona dağıtmak ya da o ürün için Process çakışması kontrolünü kapatmak.
 
 ![Bir ürünün Özel ayarlar penceresi](../.gitbook/assets/yazilim-ozel-ayarlar.png)

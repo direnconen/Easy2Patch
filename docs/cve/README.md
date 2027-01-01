@@ -1,5 +1,7 @@
 # CVE
 
+[English](../../docs-en/cve/README.md)
+
 **CVE** sayfası, katalogdaki ürünlerle eşleşen güvenlik açıklarını (CVE) ve kurulu sürümlerinizdeki açık durumunu gösterir. Sayfa üç sekmeden oluşur:
 
 | Sekme | İçerik | Sayfa |

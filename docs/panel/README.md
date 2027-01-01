@@ -1,5 +1,7 @@
 # Panel
 
+[English](../../docs-en/panel/README.md)
+
 **Panel**, Easy2Patch'e giriş yaptığınızda açılan özet sayfasıdır. Dört kart ortamınızdaki üçüncü parti yazılımların yama uyumunu, güvenlik durumunu, envanteri ve açıkların ne kadar hızlı kapatıldığını gösterir.
 
 ![Panel](../.gitbook/assets/panel.png)

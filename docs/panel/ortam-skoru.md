@@ -1,5 +1,7 @@
 # Ortam skoru
 
+[English](../../docs-en/panel/ortam-skoru.md)
+
 **Ortam skoru**, yama ve güncelleme ortamınızın ne durumda olduğunu 0–100 arası tek bir puanla ve bir harf notuyla (A–E) özetler. Panelin en üstündeki skor kartları bu puanı gösterir; karta bastığınızda skorun neden böyle çıktığını tablo ve grafiklerle açıklayan **Skor ayrıntısı** sayfası açılır.
 
 Skorun temel kuralı açıklanabilirliktir: her puan ölçülmüş bir sayıya, yazılı bir hedefe ve sabit bir ağırlığa bağlıdır. Ekranda gördüğünüz her ölçütün değeri, hedefi, kabul edilemez sınırı ve size kaç puan kaybettirdiği yazar; SCCM ve WSUS ölçütlerinde ve Intune rapor verisi eşitlenmişken rapor karşılığı olan Intune ölçütlerinde **Raporda aç** aynı sayıyı veren raporu aynı parametrelerle açar.

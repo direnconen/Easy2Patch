@@ -1,5 +1,7 @@
 # Veritabanı
 
+[English](../../../docs-en/ayarlar/baglanti-ayarlari/veritabani.md)
+
 **Ayarlar › Bağlantı Ayarları › Veritabanı** sayfası SCCM site veritabanına ve WSUS veritabanına (SUSDB) bağlantıyı tanımlar. Bu bağlantılar raporlar, envanter, kurulu cihaz sayıları ve dağıtım durumları için okunur; Easy2Patch SCCM veritabanına yazmaz. SUSDB'de yalnız bir alanı günceller: WSUS Easy2Patch ile aynı sunucudaysa, yayından sonra güncellemenin yerel yayın durumu (`tbUpdate.IsLocallyPublished`).
 
 ![SCCM ve WSUS veritabanı bağlantıları](../../.gitbook/assets/ayarlar-veritabani.png)

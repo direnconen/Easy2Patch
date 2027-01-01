@@ -1,5 +1,7 @@
 # Güncelleme dağıtımı (WSUS)
 
+[English](../../../docs-en/ayarlar/dagitim-ayarlari/guncelleme.md)
+
 **Ayarlar › Dağıtım Ayarları › Güncelleme** sayfası, WSUS'a yapılan bir yayından sonra çalıştırılacak eşitleme ve temizlik adımlarını belirler. Her adım **Servis** (zamanlanmış, servis tarafından çalıştırılan yayınlar) ve **Elle** (ekrandan başlatılan yayınlar) için ayrı seçilir. **Tümünü seç** satırı bir sütundaki tüm adımları birlikte açar veya kapatır.
 
 ![Güncelleme dağıtımı (WSUS) ayarları](../../.gitbook/assets/ayarlar-guncelleme.png)

@@ -1,5 +1,7 @@
 # Hedefteki nesneler (Bakım)
 
+[English](../../docs-en/yazilim-yonetimi/hedefteki-nesneler.md)
+
 Kanal sayfasındaki durum kartında bulunan **Bakım** düğmesi, hedef sistemde (SCCM, WSUS veya Intune) bulunan **Easy2Patch nesnelerini** listeleyen pencereyi açar. Bu pencere, katalog listesinden bağımsız olarak hedefte gerçekten ne olduğunu görmenizi ve toplu bakım yapmanızı sağlar: eski sürümleri temizlemek, süresi dolanları yeniden göndermek, plandan çıkarmak.
 
 Bu pencere bir zaman penceresi değildir ve işlemleri hedefe hemen uygular. Kurulumun hangi saatlerde yapılacağını belirleyen SCCM bakım penceresi için: [Bakım penceresi ve kurulum zamanı](bakim-penceresi-ve-kurulum-zamani.md).

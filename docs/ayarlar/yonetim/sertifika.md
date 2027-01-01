@@ -1,5 +1,7 @@
 # Sertifika
 
+[English](../../../docs-en/ayarlar/yonetim/sertifika.md)
+
 **Ayarlar › Yönetim › Sertifika** sayfası tek ekranda üç şeyi yönetir: WSUS yayınlarını ve SCCM betiklerini imzalayan **kod imzalama sertifikası**, imzaya eklenen **zaman damgası sunucuları** ve gerekirse **SCCM betikleri için ayrı sertifika**. Varsayılan olarak tek sertifika ikisine de yeter: WSUS sunucusundaki imza sertifikası SCCM betiklerini de imzalar. Sunucu tarafında yapılan her adım sayfanın sağ altındaki **İşlem kaydı** bölümüne yazılır.
 
 ![Sertifika yönetimi sayfası](../../.gitbook/assets/ayarlar-sertifika.png)

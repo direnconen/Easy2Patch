@@ -1,5 +1,7 @@
 # Olay kataloğu
 
+[English](../../../docs-en/ayarlar/gunluk-ve-entegrasyonlar/olay-katalogu-ayarlari.md)
+
 **Ayarlar › Günlük ve Entegrasyonlar › Olay kataloğu** sayfası, Windows Olay Günlüğü'ne ve SIEM'e gönderilebilecek tüm olayları listeler ve her olayın hangi kanala gönderileceğini belirlemenizi sağlar. Kimlik aralıkları: **Information 1001–3000 · Warning 3001–5000 · Error 5001–7000 · Critical 7001–9000**. Olayların tam listesi ve kategori blokları için [Olay kataloğu](../../kayitlar/olay-katalogu.md) sayfasına bakın.
 
 ![Olay kataloğu sayfası](../../.gitbook/assets/ayarlar-olay-katalogu.png)

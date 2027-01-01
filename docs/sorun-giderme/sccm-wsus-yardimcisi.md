@@ -1,5 +1,7 @@
 # SCCM/WSUS yardımcısı ve API adresi
 
+[English](../../docs-en/sorun-giderme/sccm-wsus-yardimcisi.md)
+
 SCCM ve WSUS işlemleri, Easy2Patch sitesinin altında çalışan **SCCM/WSUS yardımcısı** üzerinden yapılır. Yardımcı, site klasöründeki `ConfigMgr` klasöründen IIS'te `/ConfigMgr` ve `/WSUS` uygulamaları olarak çalışır ve kendi uygulama havuzunu kullanır ([Site klasörü, IIS ve Easy2Patch servisi](../kurulum/site-klasoru-ve-iis.md)).
 
 ## Belirti: SCCM veya WSUS işlemleri HTTP 500 veriyor
@@ -27,6 +29,26 @@ Havuzun **CLR sürümü** de **v4.0** olmalıdır (ana Easy2Patch havuzu ise "Y�
 | Havuz kimliğinin SCCM / WSUS'ta yetkisi yok | Havuz kimliğini SMS Admins ve WSUS Administrators gruplarına ekleyin; WMI / DCOM izinlerini verin ([Sistem gereksinimleri](../baslarken/sistem-gereksinimleri.md)). |
 | WSUS yönetim API'si başlatılamıyor (WSUS **Test** düğmesi "WSUS yönetim API'si bu Easy2Patch sunucusunda başlatılamadı" der; eski sürümlerde "The type initializer for 'Microsoft.UpdateServices.Internal.Constants' threw an exception") | API açılışta WSUS kurulum anahtarını (`HKLM\SOFTWARE\Microsoft\Update Services\Server\Setup`) okur. **Easy2Patch sunucusu WSUS sunucusunun kendisiyse** yardımcı havuz kimliğini yerel **WSUS Administrators** grubuna ekleyin: `net localgroup "WSUS Administrators" "IIS AppPool\ConfigMgr" /add` (havuza bir hesap atadıysanız o hesabı yazın). Bu durumda bilgisayar hesabını (`ETKİALANI\SUNUCU$`) eklemek yetmez. **WSUS başka bir sunucudaysa** bu sunucuya `Install-WindowsFeature UpdateServices-API` ile API'yi kurun. Her iki durumda da ardından IIS'te ConfigMgr havuzunu geri dönüştürün (ya da `iisreset`); hata havuz yeniden başlayana kadar önbellekte kalır. |
 | Yardımcı farklı bir sunucuda | **API adresi**ni o sunucunun adresine göre değiştirin (aşağıya bakın). |
+
+## SCCM konsolu
+
+SCCM işlemleri Configuration Manager konsolunun dosyalarını kullanır. Bu dosyalar Easy2Patch paketinde bulunmaz; kurulum, sunucudaki konsolu bulur ve yardımcıyı ona bağlar. Yalnız WSUS ya da yalnız Intune kullanıyorsanız konsol gerekmez.
+
+| İleti | Anlamı | Çözüm |
+|---|---|---|
+| "The Configuration Manager console is not installed on the Easy2Patch server." (olay **3823**) | Sunucuda konsol yok. | Konsolu Easy2Patch sunucusuna kurun, ardından aşağıdaki betiği çalıştırın. |
+| "The Configuration Manager console is installed, but Easy2Patch is not linked to it." (olay **5823**) | Konsol Easy2Patch'ten sonra kurulmuş ya da yeri değişmiş. | Aşağıdaki betiği çalıştırın. |
+| "A file of the Configuration Manager console was not found: …" (olay **5823**) | Konsol kurulumu eksik. | Konsolu onarın. |
+
+Betiği yönetici olarak açılmış PowerShell'de çalıştırın (klasör farklıysa yolu değiştirin):
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\Program Files\Easy2Patch Web Edition\sccm-console.ps1"
+```
+
+Betik yalnız `ConfigMgr\Web.config` dosyasına konsolun klasörünü yazar; tekrar çalıştırılabilir. Yardımcı kendiliğinden yeniden açılır. Easy2Patch her kurulumda ve güncellemede bu adımı kendisi yapar.
+
+"The WSUS administration API (UpdateServices-API) is not installed on the Easy2Patch server." iletisi SCCM ile ilgili değildir: `Install-WindowsFeature UpdateServices-API` ile API'yi kurun, ardından yardımcının uygulama havuzunu (`ConfigMgr`) geri dönüştürün.
 
 ## API adresi: otomatik mi, elle mi?
 

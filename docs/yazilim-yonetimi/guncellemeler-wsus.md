@@ -1,5 +1,7 @@
 # Güncellemeler (WSUS)
 
+[English](../../docs-en/yazilim-yonetimi/guncellemeler-wsus.md)
+
 **Yazılım Yönetimi › Güncellemeler (WSUS)** kanalı, katalogdaki üçüncü parti güncellemeleri WSUS sunucunuza **yerel yayın** (local publishing) olarak yayınlar. Yayınlanan güncellemeler WSUS'ta (veya SCCM ortamında yazılım güncelleştirme noktası üzerinden SCCM'de) Microsoft güncellemeleri gibi onaylanıp dağıtılır. Bu kanal tüm geçerli lisanslarda bulunur; **Free** lisansta yalnız ücretsiz katalog ürünleri listelenir.
 
 ![Güncellemeler (WSUS) sayfası](../.gitbook/assets/yazilim-guncellemeler.png)

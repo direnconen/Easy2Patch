@@ -1,5 +1,7 @@
 # Bağlantı yapılandırılmamış
 
+[English](../../docs-en/sorun-giderme/baglanti-yapilandirilmamis.md)
+
 ## Belirti
 
 * Kanal sayfasında, ürün listesinin üstünde sarı bir **Bağlantı tanımlı değil** kutusu görünür: "SCCM bağlantısı tanımlanmadığı için bu bilgi gösterilemiyor. SCCM bağlantısını tanımladığınızda liste burada görünür." (WSUS ve Intune için aynı ileti ilgili hedefin adıyla). Durum kartında hedef sistem için kırmızı **Bağlantı sorunu** etiketi bulunur.

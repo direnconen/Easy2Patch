@@ -1,5 +1,7 @@
 # Şimdi yayınla
 
+[English](../../docs-en/yazilim-yonetimi/simdi-yayinla.md)
+
 **Şimdi yayınla** seçili ürünleri plana eklemeden, **tek seferlik** ve **hemen** hedef sisteme gönderir. Zamanlanmış planı değiştirmez; sonuç satırın durumunda "elle" olarak işaretlenir.
 
 ![Seçili ürünler için toplu işlem çubuğu](../.gitbook/assets/yazilim-toplu-islem.png)

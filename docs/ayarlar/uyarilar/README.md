@@ -1,5 +1,7 @@
 # Uyarılar
 
+[English](../../../docs-en/ayarlar/uyarilar/README.md)
+
 **Ayarlar › Uyarılar** grubu, Easy2Patch'te önemli bir şey olduğunda doğru kişilere e-posta veya Teams ile haber verilmesini sağlar.
 
 | Sayfa | Ne yapılır |

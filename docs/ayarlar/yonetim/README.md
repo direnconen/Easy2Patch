@@ -1,5 +1,7 @@
 # Yönetim
 
+[English](../../../docs-en/ayarlar/yonetim/README.md)
+
 **Ayarlar › Yönetim** grubu kimlerin Easy2Patch'e erişebileceğini yayınların nasıl imzalanacağını ve WSUS'un SSL ile çalışmasını yönetir.
 
 | Sayfa | Ne yapılır |

@@ -1,5 +1,7 @@
 # Zamanlanmış plan
 
+[English](../../docs-en/yazilim-yonetimi/zamanlanmis-plan.md)
+
 Her kanalın kendi **zamanlanmış yayın planı** vardır. Plana eklediğiniz ürünler, plan her çalıştığında Easy2Patch servisi tarafından otomatik olarak yayınlanır; katalogda ürünün yeni bir sürümü varsa o sürüm hedefe gönderilir. Bir kanalın planı veya elle yayını diğer kanalları etkilemez.
 
 ![Planı düzenle penceresi](../.gitbook/assets/yazilim-plan-duzenle.png)

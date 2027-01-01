@@ -1,5 +1,7 @@
 # Bildirim gönderilemiyor
 
+[English](../../docs-en/sorun-giderme/bildirim-gonderilemiyor.md)
+
 E-posta ya da Teams bildirimleri gelmiyorsa önce hatanın ayrıntısına bakın. Ayrıntı üç yerde görünür:
 
 1. **Test sonucu** — **Ayarlar › Uyarılar › Bildirim Kanalları** sayfasında form içindeki ya da satırdaki **Test e-postası gönder** / **Test iletisi gönder**. Sonuçtaki **Ne yapmalı** kutusu sorunun adını ve çözümünü, **Adımlar** hatanın hangi aşamada (bağlantı, şifreli bağlantı, oturum açma, gönderim) oluştuğunu, **Sunucuyla yazışma** sunucunun tam yanıtını gösterir. Parolalar, gizli anahtarlar ve erişim belirteçleri `********` olarak gizlendiği için bu bölümü destek talebine ekleyebilirsiniz ([Bildirim kanalları](../ayarlar/uyarilar/bildirim-kanallari.md)).

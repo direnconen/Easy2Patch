@@ -1,5 +1,7 @@
 # Uyarı kuralları
 
+[English](../../../docs-en/ayarlar/uyarilar/uyari-kurallari.md)
+
 **Ayarlar › Uyarılar › Uyarı Kuralları** sayfasında, olay kataloğundaki olaylara göre kimlere, hangi kanaldan ve ne zaman bildirim gönderileceğini tanımlarsınız. Olay kataloğundaki her olay bir kural tetikleyicisi olabilir; koşul, alıcı, kanal, teslim ve mesaj şablonu kural başına ayarlanır.
 
 ![Uyarı kuralları sayfası](../../.gitbook/assets/ayarlar-uyari-kurallari.png)

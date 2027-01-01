@@ -1,5 +1,7 @@
 # Kayıt, e-posta doğrulama ve demo
 
+[English](../../docs-en/lisans/kayit-ve-demo.md)
+
 Easy2Patch lisans hesabınız yoksa **Lisans** sayfasından kayıt olabilir, e-posta adresinizi doğrulayabilir ve bu sunucu için demo lisansı isteyebilirsiniz. Kayıt bilgileri lisans hizmetine gönderilir.
 
 Akış dört adımdır: **1)** kayıt, **2)** e-posta doğrulama kodu, **3)** demo isteği, **4)** lisans anahtarı. Lisans anahtarı kayıt sırasında üretilmez; demo isteğiniz onaylanıp lisans yönetici tarafından atandıktan sonra e-postayla iletilir. Anahtar geldiğinde 4. adımda girilir.

@@ -1,5 +1,7 @@
 # Raporlarda ortak tanımlar
 
+[English](../../docs-en/raporlar/ortak-tanimlar.md)
+
 SCCM, WSUS ve Intune raporları aşağıdaki tanımları ortak kullanır; aynı sayı farklı raporlarda aynı anlama gelir. KPI kutularının altında hangi kapsamın hesaplandığı kısa bir satırla yazılır.
 
 ## Eksik güncelleme ve uyum

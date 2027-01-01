@@ -1,5 +1,7 @@
 # SIEM alanları (v1 / v2)
 
+[English](../../../docs-en/ayarlar/gunluk-ve-entegrasyonlar/siem-alanlari.md)
+
 Bu sayfa, Easy2Patch'in SIEM'e gönderdiği iletilerin alan sözlüğünü ve **v1 → v2 geçişinde SIEM ayrıştırıcılarında değişen alanları** anlatır. Ayar, **Ayarlar › Günlük ve Entegrasyonlar › SIEM / Syslog** sayfasındaki **Alan düzeni** seçimidir ([SIEM / Syslog](siem-syslog.md)).
 
 * **v2 (varsayılan):** Aynı bilgi her olayda hep aynı alanda gider; iç kodlar yerine okunur metin yazılır; iletinin metni tek başına anlaşılırdır: **olay — nesne — sonuç — (gerekiyorsa) ne yapılmalı**. Yükseltilen kurulumlar da v2'ye geçer.

@@ -1,5 +1,7 @@
 # Store Uygulamaları
 
+[English](../../docs-en/yazilim-yonetimi/store-uygulamalari.md)
+
 **Yazılım Yönetimi › Store Uygulamaları** sayfası, Microsoft Store'dan gelen **MSIX/AppX** uygulamalarını listeler: Hesap Makinesi, Paint, Not Defteri, Ekran Alıntısı Aracı gibi Windows'la gelen uygulamalar ve katalogdaki diğer ücretsiz Store uygulamaları. Her uygulamanın sürümünü, çerçevelerini ve bilinen CVE'lerini gösterir. Uygulamayı Intune'a Win32 uygulaması ya da SCCM'e uygulama olarak yayınlar.
 
 Bu uygulamalar Uninstall kayıt defterinde görünmez ve kullanıcı başına kayıtlıdır. Store bir GPO ile kapatıldığında da güncellenmezler. Bu sayfa onları cihaz genelinde, Store'a erişmeden günceller.

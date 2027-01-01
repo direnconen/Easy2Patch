@@ -1,5 +1,7 @@
 # Gönder menüsü
 
+[English](../../docs-en/yazilim-yonetimi/gonder-menusu.md)
+
 **Gönder menüsü**, Yazılım Yönetimi dışındaki ekranlarda bir ürünün adına tıkladığınızda açılır. Ürünü hangi kanala göndereceğinizi siz seçersiniz; ürün adına tıklamak sizi doğrudan SCCM kanalına götürmez.
 
 Menü şu ekranlarda ürün adına tıklayınca açılır:

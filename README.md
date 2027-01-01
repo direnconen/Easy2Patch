@@ -6,7 +6,7 @@
 | | Türkçe | English |
 |---|---|---|
 | **İndir / Download** | [Son kararlı sürüm](../../releases/latest) · [Tüm sürümler](../../releases) | [Latest stable](../../releases/latest) · [All releases](../../releases) |
-| **Belgeler / Docs** | [Yardım](docs/README.md) · [Kurulum](docs/kurulum/README.md) · [Yükseltme](docs/kurulum/yukseltme.md) | The documentation is in Turkish |
+| **Belgeler / Docs** | [Yardım](docs/README.md) · [Kurulum](docs/kurulum/README.md) · [Yükseltme](docs/kurulum/yukseltme.md) | [Help](docs-en/README.md) · [Installation](docs-en/kurulum/README.md) · [Upgrade](docs-en/kurulum/yukseltme.md) |
 | **Yenilikler / What's new** | [Değişiklik günlüğü](CHANGELOG.md) | [Changelog](CHANGELOG.md) |
 | **Destek / Support** | [Sorun bildir ya da özellik iste](../../issues/new/choose) · [Destek](SUPPORT.md) | [Report a problem or request a feature](../../issues/new/choose) · [Support](SUPPORT.md) |
 

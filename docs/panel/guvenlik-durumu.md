@@ -1,5 +1,7 @@
 # Güvenlik durumu
 
+[English](../../docs-en/panel/guvenlik-durumu.md)
+
 Bu kart, katalog ürünlerine bağlı CVE kayıtlarını (CVE eşleşmesi) özetler. Ayrıntılı liste için **CVE** sayfasına geçebilirsiniz ([CVE](../cve/README.md)).
 
 ## Göstergeler

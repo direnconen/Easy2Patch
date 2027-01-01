@@ -1,5 +1,7 @@
 # Bakım
 
+[English](../../../docs-en/ayarlar/genel-ayarlar/bakim.md)
+
 **Ayarlar › Genel Ayarlar › Bakım** sayfası tek tıkla çalıştırılan bakım işlemlerini ve veritabanı şeması panelini içerir. Her işlem çalıştırılmadan önce onay ister: "'…' işlemi çalıştırılacak. Devam edilsin mi?" İşlem bittiğinde sonucu bildirim olarak gösterilir ve kayıtlara yazılır. **Geçici klasörü temizle** süre alabilen bir arka plan işidir; ilerlemesi satırda görünür (aşağıya bakın).
 
 ![Bakım işlemleri](../../.gitbook/assets/ayarlar-bakim.png)

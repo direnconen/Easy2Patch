@@ -1,5 +1,7 @@
 # Kimlik (LDAP / Entra ID)
 
+[English](../../../docs-en/ayarlar/genel-ayarlar/kimlik.md)
+
 **Ayarlar › Genel Ayarlar › Kimlik (LDAP / Entra ID)** sayfası, kullanıcıların etki alanı veya Entra ID hesaplarıyla giriş yapabilmesi ve rollere kullanıcı / grup eklenebilmesi için dizin bağlantılarını tanımlar.
 
 ![Kimlik sayfası, dizin bağlantıları](../../.gitbook/assets/ayarlar-kimlik.png)

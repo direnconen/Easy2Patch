@@ -1,5 +1,7 @@
 # Windows Event Log
 
+[English](../../../docs-en/ayarlar/gunluk-ve-entegrasyonlar/windows-event-log.md)
+
 **Ayarlar › Günlük ve Entegrasyonlar › Windows Event Log** sayfası, Easy2Patch olaylarının Easy2Patch sunucusunun Windows olay günlüğüne yazılmasını yapılandırır. SIEM toplayıcıları ve izleme araçları olayları buradan toplayabilir.
 
 ![Windows Event Log ayarları ve olay listesi](../../.gitbook/assets/ayarlar-event-log.png)

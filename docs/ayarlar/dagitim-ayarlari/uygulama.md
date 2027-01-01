@@ -1,5 +1,7 @@
 # Uygulama dağıtımı (SCCM)
 
+[English](../../../docs-en/ayarlar/dagitim-ayarlari/uygulama.md)
+
 **Ayarlar › Dağıtım Ayarları › Uygulama** sayfası, yayınlanan uygulamaların SCCM'de nasıl oluşturulacağını, içeriğin nereye dağıtılacağını ve dağıtımın nasıl yapılacağını belirler. Değerler varsayılandır; ürün bazında **Özel ayarlar** ile değiştirilebilir. Bu sayfa **Advanced**, **Enterprise** ve **Demo** lisanslarında görünür.
 
 ![Uygulama dağıtımı (SCCM) ayarları](../../.gitbook/assets/ayarlar-uygulama.png)

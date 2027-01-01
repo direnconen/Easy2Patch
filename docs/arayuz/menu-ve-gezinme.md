@@ -1,5 +1,7 @@
 # Menü ve gezinme
 
+[English](../../docs-en/arayuz/menu-ve-gezinme.md)
+
 ## Ana menü
 
 Sol taraftaki ana menü şu öğelerden oluşur. Yalnızca rolünüzün görmeye yetkili olduğu ve lisansınızın kapsadığı öğeler listelenir.

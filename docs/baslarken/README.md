@@ -1,5 +1,7 @@
 # Başlarken
 
+[English](../../docs-en/baslarken/README.md)
+
 Bu bölüm Easy2Patch'i ilk kez kullanacak yöneticiler içindir. Sırasıyla okuduğunuzda ürünü çalışır hale getirmek için gereken her şeyi öğrenirsiniz.
 
 | Sayfa | Ne öğreneceksiniz |

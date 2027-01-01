@@ -1,5 +1,7 @@
 # Yedekleme önerileri
 
+[English](../../docs-en/kurulum/yedekleme.md)
+
 Easy2Patch'in durumu büyük ölçüde kendi veritabanında tutulur. Aşağıdaki öğeleri düzenli olarak yedeklemeniz, bir sunucu arızasında ya da taşıma sırasında kurulumu kısa sürede geri getirmenizi sağlar.
 
 ## Ne yedeklenmeli?

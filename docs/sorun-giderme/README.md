@@ -1,5 +1,7 @@
 # Sorun giderme ve SSS
 
+[English](../../docs-en/sorun-giderme/README.md)
+
 Bu bölüm sık karşılaşılan durumları belirtiden yola çıkarak anlatır. Bir sorunu incelerken genel sıra şudur:
 
 1. **Hakkında** sayfasındaki **Bileşenler** listesine bakın: hangi bileşen sorunlu? ([Hakkında](../arayuz/hakkinda.md))

@@ -1,5 +1,7 @@
 # İlk giriş
 
+[English](../../docs-en/baslarken/ilk-giris.md)
+
 Easy2Patch'e tarayıcıdan, kurulumda tanımlanan adresle erişilir (ör. `https://e2p.sirket.local`). Oturum açmadan hiçbir sayfa görüntülenmez; tüm girişler kayıt altına alınır.
 
 ## Giriş ekranı

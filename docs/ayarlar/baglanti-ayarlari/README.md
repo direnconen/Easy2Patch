@@ -1,5 +1,7 @@
 # Bağlantı Ayarları
 
+[English](../../../docs-en/ayarlar/baglanti-ayarlari/README.md)
+
 **Ayarlar › Bağlantı Ayarları** grubu, Easy2Patch'in yayın hedeflerine (SCCM, WSUS, Intune), rapor ve envanter için kullandığı veritabanlarına nasıl bağlanacağını tanımlar. Kurulu sürüm CVE değerlendirmesi için ayrı bir bağlantı yoktur; katalog kaynağı bağlantısı kullanılır.
 
 | Sayfa | Ne bağlanır | Lisans |

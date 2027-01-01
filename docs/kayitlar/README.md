@@ -1,5 +1,7 @@
 # Kayıtlar ve Denetim
 
+[English](../../docs-en/kayitlar/README.md)
+
 **Kayıtlar** sayfası Easy2Patch'te yapılan her işlemin, her yayının, her girişin ve her hatanın kaydını tutar. Kayıtlar yalnızca eklenir; silinemez ve değiştirilemez. Denetim kayıtları birbirine zincirlenir ve düzenli olarak güvenilir bir zaman damgasıyla mühürlenir; böylece sonradan yapılan bir değişiklik doğrulamada yakalanır.
 
 Sayfanın üstünde **bütünlük şeridi**, altında altı sekme bulunur. Her sekmenin yanında kayıt sayısı gösterilir. Seçtiğiniz sekme ve filtreler sayfanın adresine yazılır; adresi paylaşarak bir meslektaşınıza aynı görünümü gönderebilirsiniz.

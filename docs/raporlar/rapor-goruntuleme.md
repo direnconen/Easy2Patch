@@ -1,5 +1,7 @@
 # Rapor görüntüleme
 
+[English](../../docs-en/raporlar/rapor-goruntuleme.md)
+
 Bir raporu açtığınızda üstte raporun adı, kaynağı ve araç düğmeleri, altında filtre çubuğu ve raporun bölümleri (göstergeler, grafikler, tablolar) yer alır.
 
 ![Bir raporun açıklaması ve filtreleri](../.gitbook/assets/rapor-goruntuleme.png)

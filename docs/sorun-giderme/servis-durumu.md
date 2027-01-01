@@ -1,5 +1,7 @@
 # Easy2Patch servisinin durumu
 
+[English](../../docs-en/sorun-giderme/servis-durumu.md)
+
 Zamanlanmış yayınlar, katalog eşitleme, envanter güncellemesi, CVE tabanlı otomatik yayın, denetim mühürleme ve diğer arka plan işleri **zamanlayıcı** (Easy2Patch servisi) tarafından yürütülür. Easy2Patch 4.1.12 ve sonrasında zamanlayıcı web uygulamasının içinde çalışır ve IIS sitesiyle birlikte başlar; ayrı bir Windows servisi yoktur. Zamanlayıcı durmuşsa web arayüzü çalışmaya devam eder ama bu işler yapılmaz.
 
 ## Servisin durumunu nereden görürüm?

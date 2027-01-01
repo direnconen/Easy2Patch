@@ -1,5 +1,7 @@
 # Arayüz
 
+[English](../../docs-en/arayuz/README.md)
+
 Easy2Patch arayüzü üç bölümden oluşur: solda **ana menü**, üstte **konum çubuğu** ve araçlar (arama, dil, tema, bildirimler), ortada açtığınız sayfa.
 
 | Sayfa | İçerik |

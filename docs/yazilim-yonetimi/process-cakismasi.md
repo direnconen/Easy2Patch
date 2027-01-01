@@ -1,5 +1,7 @@
 # Process çakışması
 
+[English](../../docs-en/yazilim-yonetimi/process-cakismasi.md)
+
 Bir uygulama güncellenirken o uygulamanın process'i kullanıcının bilgisayarında çalışıyorsa kurulum başarısız olabilir ya da yeniden başlatma gerektirebilir. Easy2Patch, yayınladığı paketlere bu durumu kurulumdan hemen önce denetleyen bir adım ekler. Ne yapılacağını siz belirlersiniz.
 
 > [!NOTE]

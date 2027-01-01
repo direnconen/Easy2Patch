@@ -1,5 +1,7 @@
 # 4.0 ve 4.x sürümlerinden yükseltme
 
+[English](../../docs-en/kurulum/yukseltme.md)
+
 Easy2Patch 4.0.x ve 4.1.x kurulumları **yerinde** yükseltilir: aynı sunucu, aynı IIS sitesi, aynı veritabanı. Ayarlarınız, ürün planlarınız, yayın geçmişiniz ve kayıtlarınız korunur.
 
 ## Başlamadan önce

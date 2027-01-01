@@ -1,5 +1,7 @@
 # Tema, dil ve bildirimler
 
+[English](../../docs-en/arayuz/tema-dil-bildirimler.md)
+
 Üst çubuğun sağ tarafında arayüzün görünümünü ve dilini değiştiren seçiciler ile bildirim zili bulunur. Bu tercihler kullanıcıya ve tarayıcıya özeldir; diğer kullanıcıları etkilemez.
 
 ## Dil

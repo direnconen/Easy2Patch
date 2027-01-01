@@ -1,5 +1,7 @@
 # Lisansı etkinleştirme
 
+[English](../../docs-en/lisans/etkinlestirme.md)
+
 ## Lisans bilgisi
 
 Sayfanın solundaki **Lisans bilgisi** kartı etkin lisansı özetler:

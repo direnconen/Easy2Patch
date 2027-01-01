@@ -1,5 +1,7 @@
 # Uygulamalar (SCCM)
 
+[English](../../docs-en/yazilim-yonetimi/uygulamalar-sccm.md)
+
 **Yazılım Yönetimi › Uygulamalar (SCCM)** kanalı, katalogdaki üçüncü parti ürünleri Microsoft Configuration Manager'a **uygulama** olarak yayınlar ve isterseniz koleksiyonlara dağıtır. Bu kanal **Advanced**, **Enterprise** ve **Demo** lisanslarında görünür.
 
 ![Uygulamalar (SCCM) sayfası](../.gitbook/assets/yazilim-uygulamalar.png)

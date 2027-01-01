@@ -1,5 +1,7 @@
 # Giriş sorunları
 
+[English](../../docs-en/sorun-giderme/giris-sorunlari.md)
+
 Önce **Kayıtlar › Girişler** sekmesinde ilgili denemenin **Mesaj** sütununa bakın; neden çoğunlukla orada yazar ([Girişler ve hatalar](../kayitlar/girisler-ve-hatalar.md)).
 
 | Belirti | Neden | Çözüm |

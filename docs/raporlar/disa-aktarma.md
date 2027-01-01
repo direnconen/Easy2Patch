@@ -1,5 +1,7 @@
 # Dışa aktarma ve yazdırma
 
+[English](../../docs-en/raporlar/disa-aktarma.md)
+
 ## Dışa aktarma
 
 Rapor sayfasındaki **Dışa aktar** menüsü raporu **geçerli filtrelerle** bir dosyaya aktarır. Menüde sunucunun desteklediği biçimler iki grupta listelenir:

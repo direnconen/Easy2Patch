@@ -1,5 +1,7 @@
 # Destek için toplanacak bilgiler
 
+[English](../../docs-en/sorun-giderme/destek-icin-bilgi.md)
+
 Destek talebi açarken aşağıdaki bilgileri eklemeniz sorunun hızlı çözülmesini sağlar. Destek iletişim bilgileri **Hakkında** sayfasının **Destek** bölümündedir.
 
 ## Her talepte

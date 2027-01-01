@@ -1,5 +1,7 @@
 # Canlı akış
 
+[English](../../docs-en/kayitlar/canli-akis.md)
+
 **Kayıtlar › Canlı akış** sekmesi, Easy2Patch'te oluşan olayları gerçek zamanlı olarak gösterir: yayın adımları ve ilerlemesi, görev çalışmaları, uyarılar ve hatalar. Bir yayını veya bir sorunu anlık izlemek için kullanılır.
 
 ## Bağlantı durumu

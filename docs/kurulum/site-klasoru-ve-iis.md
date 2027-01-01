@@ -1,5 +1,7 @@
 # Site klasörü, IIS ve Easy2Patch servisi
 
+[English](../../docs-en/kurulum/site-klasoru-ve-iis.md)
+
 ## Teslim edilen klasör
 
 Easy2Patch tek bir site klasörü olarak teslim edilir (ör. `Easy2Patch42\`) ve aynı içerik sürüm numaralı bir zip dosyası olarak da gelir (ör. `Easy2Patch42-4.1.6.1307.zip`). Klasörün yapısı:

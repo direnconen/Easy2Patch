@@ -1,5 +1,7 @@
 # Satır durumları ve renkler
 
+[English](../../docs-en/yazilim-yonetimi/satir-durumlari.md)
+
 Ürün listesinde her satır iki şeyi gösterir: ürünün **plan** ile ilişkisi ve son yayının **sonucu** (durum). Kanal listelerindeki **Plan** sütunu planla ilişkiyi gösterir; gönderimin elle mi zamanlanmış mı yapıldığı **Durum** hücresinde ("· Elle" / "· Zamanlanmış") ve **Dağıtım kayıtları** ekranının **Gönderim şekli** sütununda yazar.
 
 ## Plan ve satırın sol kenar rengi

@@ -1,5 +1,7 @@
 # Hangi kurallarla gönderildi? · Dağıtım kayıtları · Tekrar gönder (üzerine yaz)
 
+[English](../../docs-en/yazilim-yonetimi/gonderim-kurallari.md)
+
 Easy2Patch her gönderimde (yayın, dağıtım, tekrar gönderim) ürünün hedefe giden **etkin kurallarını** kaydeder. Böylece bir uygulamanın SCCM'e, WSUS'a ya da Intune'a hangi kurulum komutuyla, hangi algılama kuralıyla, hangi koleksiyona ve hangi amaçla gittiği sonradan görülebilir.
 
 ## Neler kaydedilir?

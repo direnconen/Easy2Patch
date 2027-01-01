@@ -1,5 +1,7 @@
 # Ayarları dışa / içe aktarma
 
+[English](../../docs-en/ayarlar/ayarlari-disa-ice-aktarma.md)
+
 Easy2Patch ayarlarını bir dosyaya aktarabilir, bu dosyayı başka bir Easy2Patch 4 sunucusuna (veya aynı sunucuya) geri yükleyebilir ya da **Easy2Patch 3** ayar dosyasını içe aktarabilirsiniz. Düğmeler **Ayarlar › Genel Ayarlar › Genel** sayfasının altındadır ve yalnız **Administrator** rolüne görünür (`settings.config.transfer`); Root bu düğmeleri görmez.
 
 ## Neler aktarılır, neler aktarılmaz?

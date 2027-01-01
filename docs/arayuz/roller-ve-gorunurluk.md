@@ -1,5 +1,7 @@
 # Roller ve görünürlük
 
+[English](../../docs-en/arayuz/roller-ve-gorunurluk.md)
+
 Easy2Patch'te ne görebileceğinizi ve neyi değiştirebileceğinizi iki şey belirler: **rolünüz** ve **lisansınız**. Erişiminiz olmayan menü öğeleri ve düğmeler gizlenir; pasif olarak gösterilmez.
 
 ## Roller

@@ -1,5 +1,7 @@
 # Tablolar, filtreler ve formlar
 
+[English](../../docs-en/arayuz/tablolar-ve-filtreler.md)
+
 Easy2Patch'teki listeler ve ayar formları aynı davranışları paylaşır. Bu sayfa her yerde geçerli olan kullanım şekillerini özetler.
 
 ## Sıralama

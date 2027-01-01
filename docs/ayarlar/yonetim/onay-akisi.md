@@ -1,5 +1,7 @@
 # Onay akışı
 
+[English](../../../docs-en/ayarlar/yonetim/onay-akisi.md)
+
 Bazı işlemler tek kişinin kararıyla uygulanmaz: halkalı dağıtımda **Onaylı** halkaya geçiş, durdurmanın sürdürülmesi, eşiği aşan bir gönderim ve halka dışı gönderim bir **onay talebi** açar. Talepler **Yazılım Yönetimi › Onay bekleyenler** sayfasında toplanır. Menüdeki rozet, karar verebileceğiniz bekleyen talep sayısını gösterir.
 
 ## Onay türleri

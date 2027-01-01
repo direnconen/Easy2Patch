@@ -1,5 +1,7 @@
 # Lisans
 
+[English](../../docs-en/lisans/README.md)
+
 **Lisans** sayfası etkin lisansınızı gösterir ve lisansı çevrim içi etkinleştirmenizi, kayıt olmanızı, demo lisansı istemenizi ve lisans anahtarını onaylamanızı sağlar. Lisans, Easy2Patch sunucusunun **makine kimliğine** bağlanır.
 
 | Sayfa | İçerik |

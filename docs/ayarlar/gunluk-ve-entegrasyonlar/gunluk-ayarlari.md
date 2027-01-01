@@ -1,5 +1,7 @@
 # Günlük ayarları
 
+[English](../../../docs-en/ayarlar/gunluk-ve-entegrasyonlar/gunluk-ayarlari.md)
+
 **Ayarlar › Günlük ve Entegrasyonlar › Günlük ayarları** sayfası Easy2Patch'in sunucudaki günlük dosyalarını yapılandırır. Seçilen seviye ve üstündekiler yazılır.
 
 ![Günlük ayarları](../../.gitbook/assets/ayarlar-gunluk.png)

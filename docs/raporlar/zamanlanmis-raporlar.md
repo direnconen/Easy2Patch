@@ -1,5 +1,7 @@
 # Zamanlanmış raporlar
 
+[English](../../docs-en/raporlar/zamanlanmis-raporlar.md)
+
 Bir raporu belirli aralıklarla otomatik çalıştırıp e-posta ve / veya Teams ile gönderebilirsiniz. Her rapor için farklı parametre ve zamanlamalarla birden çok plan oluşturulabilir. Zamanlanmış rapor oluşturmak için **Report Operator** veya **Administrator** rolü gerekir.
 
 ![Zamanlanmış raporlar sayfası](../.gitbook/assets/raporlar-zamanlanmis.png)

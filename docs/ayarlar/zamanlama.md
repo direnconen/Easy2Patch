@@ -1,5 +1,7 @@
 # Zamanlama
 
+[English](../../docs-en/ayarlar/zamanlama.md)
+
 **Ayarlar › Zamanlama** sayfası dört kanalın zamanlanmış yayın planlarını yan yana, Easy2Patch servisinin yürüttüğü zamanlanmış görevleri ve servisin durumunu tek ekranda gösterir. Her kanalın kendi planı vardır; bir kanalın planı veya elle yayını diğerlerini etkilemez.
 
 ![Zamanlama sayfası](../.gitbook/assets/ayarlar-zamanlama.png)

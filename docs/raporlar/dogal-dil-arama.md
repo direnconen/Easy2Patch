@@ -1,5 +1,7 @@
 # Doğal dil arama
 
+[English](../../docs-en/raporlar/dogal-dil-arama.md)
+
 Raporları adını bilmeden, ne görmek istediğinizi bir cümleyle yazarak bulabilirsiniz. Arama kutusu **Raporlar** sayfasının en üstündedir; aynı arama komut paletinin **Raporlar** grubunda da çalışır ([Arama ve komut paleti](../arayuz/arama-ve-komut-paleti.md)).
 
 ## Nasıl yazılır?

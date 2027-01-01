@@ -1,5 +1,7 @@
 # Girişler ve hatalar
 
+[English](../../docs-en/kayitlar/girisler-ve-hatalar.md)
+
 ## Girişler
 
 **Kayıtlar › Girişler** sekmesi tüm oturum açma denemelerini listeler.

@@ -1,5 +1,7 @@
 # Easy2Patch nedir?
 
+[English](../docs-en/README.md)
+
 Easy2Patch, kurumunuzdaki Windows bilgisayarlarda kurulu **üçüncü parti yazılımları** (tarayıcılar, PDF okuyucular, sıkıştırma araçları, geliştirici araçları, iş uygulamaları…) güncel tutmak için kullanılan bir güncelleme yönetimi ürünüdür. Easy2Patch, üreticilerin yayımladığı yeni sürümleri hazır bir **katalogdan** alır, kurulum paketlerini indirir, doğrular, imzalar ve mevcut dağıtım altyapınıza **yayınlar**:
 
 | Kanal | Hedef sistem | Ne oluşturulur |

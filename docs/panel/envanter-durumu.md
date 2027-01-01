@@ -1,5 +1,7 @@
 # Envanter durumu
 
+[English](../../docs-en/panel/envanter-durumu.md)
+
 Bu kart, son 7 günde rapor veren ve vermeyen cihazları işletim sistemine göre gösterir. Raporlamayan cihazların yama uyumu bilgisi eskimiş olabilir; bu cihazlar diğer kartlardaki oranları da etkiler.
 
 | Gösterge | Anlamı |

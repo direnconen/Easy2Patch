@@ -1,5 +1,7 @@
 # Intune Güncellemeleri
 
+[English](../../docs-en/yazilim-yonetimi/intune-guncellemeleri.md)
+
 **Yazılım Yönetimi › Intune Güncellemeleri** kanalı, katalogdaki üçüncü parti **güncelleme** paketlerini Microsoft Intune'a Win32 uygulaması olarak yayınlar. Bu kanal **Enterprise** ve **Demo** lisanslarında görünür. Uygulama kanalından ayrı bir plana, ayrı bir yayın kilidine ve ayrı bir kayıt geçmişine sahiptir.
 
 ## Intune Uygulamaları kanalından farkı

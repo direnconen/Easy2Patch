@@ -1,5 +1,7 @@
 # Haftalık özet
 
+[English](../../docs-en/panel/haftalik-ozet.md)
+
 **Haftalık özet** sayfası seçili dönemde (hafta, ay veya yıl) katalogda yayımlanan güncellemeleri, kapattıkları açıkları ve ortamınızdaki etkilerini listeler. Üstteki göstergeler (yeni güncelleme, kapatılan açık, kritik, KEV, etkilenen ürün ve cihaz, planda veya yayında, kurulu ama planda değil) ile altındaki liste aynı kayıttan gelir; sayı ile liste birbirini tutar.
 
 ## Kartlarla listeyi süzme

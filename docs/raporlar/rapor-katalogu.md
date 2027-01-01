@@ -1,5 +1,7 @@
 # Rapor kataloğu ve senaryolar
 
+[English](../../docs-en/raporlar/rapor-katalogu.md)
+
 **Raporlar** menüsü **rapor kataloğu** sayfasıyla açılır. Sayfa yukarıdan aşağıya dört bölümden oluşur.
 
 ## 1. Ne görmek istiyorsunuz?

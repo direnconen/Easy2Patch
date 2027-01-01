@@ -1,5 +1,7 @@
 # SCCM ve WSUS veritabanı yetkileri
 
+[English](../../docs-en/kurulum/sccm-wsus-veritabani-yetkileri.md)
+
 Bu sayfa, Easy2Patch'in SCCM site veritabanında (`CM_<site kodu>`) ve WSUS veritabanında (`SUSDB`) ihtiyaç duyduğu yetkileri ve bunları kurulum düzeninize göre veren SQL betiğini içerir. Easy2Patch'in kendi veritabanı için [Gereksinimler ve izinler](gereksinimler-ve-izinler.md#6-sql-server) sayfasına bakın.
 
 ## Gereken yetkiler

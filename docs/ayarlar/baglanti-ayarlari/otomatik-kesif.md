@@ -1,5 +1,7 @@
 # Otomatik keşif
 
+[English](../../../docs-en/ayarlar/baglanti-ayarlari/otomatik-kesif.md)
+
 **Otomatik keşif**, SCCM ve WSUS bağlantıları için gereken sunucu ve veritabanı bilgilerini ortamınızdan bulmaya çalışır; bulduğu her adayı doğrular ve tek tıkla forma uygulamanızı sağlar. Keşif şu yerlerde **Keşfet** düğmesiyle açılır:
 
 * **Ayarlar › Bağlantı Ayarları › SCCM** — **SMS Provider sunucusu** alanının yanında,

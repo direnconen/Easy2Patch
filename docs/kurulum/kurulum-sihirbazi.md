@@ -1,5 +1,7 @@
 # Kurulum sihirbazı
 
+[English](../../docs-en/kurulum/kurulum-sihirbazi.md)
+
 Kurulum programı Easy2Patch dosyalarını sunucuya bıraktıktan sonra **kurulum sihirbazı** Easy2Patch'i çalışır duruma getirir: IIS sitesi, veritabanı, Active Directory bağlantısı, `root` parolası ve yöneticiler. Sihirbaz site klasöründeki `Easy2Patch.Setup.exe` dosyasıdır.
 
 > [!NOTE]

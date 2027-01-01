@@ -1,5 +1,7 @@
 # Ürün detayı
 
+[English](../../docs-en/yazilim-yonetimi/urun-detayi.md)
+
 Bir ürünün ayrıntısını açmak için satıra çift tıklayın, ürün adına tıklayın veya satırın **⋯** menüsünden **Detaylar**'ı seçin. Ayrıntı sağdan açılan bir panelde gösterilir.
 
 ## Başlık ve rozetler

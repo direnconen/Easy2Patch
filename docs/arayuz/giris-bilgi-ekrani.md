@@ -1,5 +1,7 @@
 # Giriş bilgi ekranı
 
+[English](../../docs-en/arayuz/giris-bilgi-ekrani.md)
+
 Portala girdiğinizde, dikkat gerektiren bir durum varsa ekranın ortasında kısa bir **Dikkat gerektiren durumlar** penceresi açılır. Her durum tek satırdır; satırın sonundaki **Aç** bağlantısı ilgili ekranı **yeni bir tarayıcı sekmesinde** açar, böylece pencereyi kapatmadan hatanın ayrıntısına bakabilirsiniz.
 
 ## Kimler görür

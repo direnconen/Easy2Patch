@@ -1,5 +1,7 @@
 # SIEM / Syslog
 
+[English](../../../docs-en/ayarlar/gunluk-ve-entegrasyonlar/siem-syslog.md)
+
 **Ayarlar › Günlük ve Entegrasyonlar › SIEM / Syslog** sayfası, Easy2Patch olaylarını Syslog üzerinden SIEM sisteminize (ör. bir güvenlik izleme platformu veya Syslog toplayıcısı) gönderir.
 
 ![SIEM / Syslog ayarları](../../.gitbook/assets/ayarlar-syslog.png)

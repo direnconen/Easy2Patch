@@ -1,5 +1,7 @@
 # Veritabanı oluşturma ve yükseltme
 
+[English](../../docs-en/kurulum/veritabani.md)
+
 Easy2Patch'in kendi veritabanı (varsayılan adı `Easy2Patch`) için kurulumda ya da yükseltmede **hiçbir SQL betiği çalıştırmanız gerekmez**. Veritabanını uygulama, ilk açılışta kendisi oluşturur, yükseltir ve varsayılan verilerle doldurur.
 
 ## İlk kurulumda

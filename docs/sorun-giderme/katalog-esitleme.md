@@ -1,5 +1,7 @@
 # Katalog eşitleme sorunları
 
+[English](../../docs-en/sorun-giderme/katalog-esitleme.md)
+
 Easy2Patch kataloğu Easy2Patch servisinin **Katalog eşitleme** görevi tarafından varsayılan olarak **her gün 03:00'te** eşitlenir (**Ayarlar › Zamanlama** sayfasındaki **Katalog eşitleme** kartından değiştirilir). Store Uygulamaları kataloğu da aynı eşitlemede indirilir ([Store Uygulamaları](../yazilim-yonetimi/store-uygulamalari.md#store-kataloğu)). Eşitlenen yeni sürümler ürün listelerinde görünür ve planlar bir sonraki çalışmada bu sürümleri yayınlar.
 
 ## Katalog durumunu görme

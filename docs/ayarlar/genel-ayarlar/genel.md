@@ -1,5 +1,7 @@
 # Genel
 
+[English](../../../docs-en/ayarlar/genel-ayarlar/genel.md)
+
 **Ayarlar › Genel Ayarlar › Genel** sayfası indirme ve zaman aşımı ayarlarını, sunucunun disk kullanımını ve ayar dışa / içe aktarma düğmelerini içerir. Giriş deneme sayısı, kilitlenme süresi ve oturum süreleri **Giriş** sayfasındadır ([Giriş (Captcha / 2FA)](giris-ve-2fa.md)).
 
 Bu sayfayı Root görmez ([Root hesabı](../../arayuz/roller-ve-gorunurluk.md#root-hesabı)).

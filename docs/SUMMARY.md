@@ -1,5 +1,7 @@
 # İçindekiler
 
+[English](../docs-en/SUMMARY.md)
+
 * [Easy2Patch nedir?](README.md)
 
 ## Başlarken

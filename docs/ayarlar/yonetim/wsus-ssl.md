@@ -1,5 +1,7 @@
 # WSUS SSL
 
+[English](../../../docs-en/ayarlar/yonetim/wsus-ssl.md)
+
 **Ayarlar › Yönetim › WSUS SSL** sayfası Easy2Patch'in WSUS (ve SCCM kullanıyorsanız yazılım güncelleştirme noktası) ile HTTPS üzerinden çalışmasını birkaç tıkla kurar ve gerekirse HTTP'ye geri döndürür. Sayfa WSUS sunucusunu ve SCCM yapılandırmasını **değiştirir**; hiçbir değişiklik kendiliğinden yapılmaz, her değişiklik sizin onayınızla başlar.
 
 Sayfayı **görmek** için `settings.wsusssl.view` izni gerekir: **Read-Only**, **Update Manager** ve **Administrator** rollerinde vardır. Bu izinle durum özeti, son denetim ve süren ya da son işlemin adımları salt okunur görünür; düğmeler kapalıdır. Durumu yenilemek, ayar kaydetmek, akışı yürütmek, **Düzelt**, PFX içe aktarma, betik paketi ve **HTTP'ye geri dön** için ayrıca `settings.wsusssl.manage` izni gerekir; bu izin yalnız **Administrator** rolündedir. WSUS yeteneği içeren her lisans yeterlidir; SCCM'e ait bölümler (güncelleştirme noktası, 3. taraf ayarları, istemci imza güveni, eşitleme ve tarama durumu) için **Advanced**, **Enterprise** ya da **Demo** lisansı gerekir; SCCM lisansı yoksa bu bölümler görünmez. Ayrıntı: [Lisansa göre görünen özellikler](../../lisans/lisansa-gore-ozellikler.md).

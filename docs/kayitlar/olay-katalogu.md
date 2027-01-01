@@ -1,5 +1,7 @@
 # Olay kataloğu
 
+[English](../../docs-en/kayitlar/olay-katalogu.md)
+
 Easy2Patch'te kayda değer her durum, kimliği sabit bir **olay** olarak yazılır. Aynı olay kimliği arayüzdeki kayıtlarda, günlük dosyalarında (`[E1234]` biçiminde), Windows Olay Günlüğü'nde ve SIEM iletilerinde kullanılır. Bu sayede bir olayı her kanalda aynı numarayla arayabilir, SIEM ve uyarı kurallarınızı numaraya göre kurabilirsiniz. Olay kimlikleri bir kez verilir ve sürümler arasında değişmez.
 
 ## Kimlik aralıkları

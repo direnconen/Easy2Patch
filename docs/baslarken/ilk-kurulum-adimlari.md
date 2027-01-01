@@ -1,5 +1,7 @@
 # İlk kurulum adımları
 
+[English](../../docs-en/baslarken/ilk-kurulum-adimlari.md)
+
 Kurulumdan sonra Easy2Patch'i ilk yayına hazırlamak için aşağıdaki sırayı izleyin. Her adımın ayrıntısı ilgili ayar sayfasında anlatılır.
 
 IIS sitesi, veritabanı, Active Directory bağlantısı, `root` parolası ve yöneticiler [Kurulum sihirbazı](../kurulum/kurulum-sihirbazi.md) ile ayarlanmış olmalıdır. Sihirbazda girdiğiniz etki alanı ve yöneticiler aşağıdaki 2. adımda hazır gelir.

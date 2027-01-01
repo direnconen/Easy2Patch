@@ -1,5 +1,7 @@
 # Halkalar arası çakışma ve otomatik hariç tutma
 
+[English](../../docs-en/yazilim-yonetimi/halka-cakismasi.md)
+
 Aynı cihaz birden çok halkanın hedefinde olabilir. Tipik örnek: Canary için küçük bir koleksiyon, Prod için "All Desktop and Server Clients" gibi geniş bir koleksiyon. Canary'deki cihazlar Prod koleksiyonunda da vardır.
 
 Easy2Patch bu durumda iki şey yapar:

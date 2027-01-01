@@ -1,5 +1,7 @@
 # Etkinlik ve kayıt ayrıntısı
 
+[English](../../docs-en/kayitlar/etkinlik.md)
+
 **Kayıtlar › Etkinlik** sekmesi Easy2Patch'teki tüm denetim kayıtlarını listeler: kim, ne zaman, neyi, nereden yaptı ve sonucu ne oldu.
 
 ![Kayıtlar sayfasının Etkinlik sekmesi, Değişiklik süzgeciyle](../.gitbook/assets/kayitlar-etkinlik.png)

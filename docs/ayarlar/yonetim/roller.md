@@ -1,5 +1,7 @@
 # Roller
 
+[English](../../../docs-en/ayarlar/yonetim/roller.md)
+
 **Ayarlar › Yönetim › Roller** sayfası, kullanıcıların Easy2Patch'te hangi yetkilerle çalışacağını belirler. Rol üyeleri etki alanı kullanıcıları ve grupları ya da Entra ID nesneleridir. Roller sabittir; yeni rol tanımlanmaz. Her rolün neyi görebildiği ve değiştirebildiği [Roller ve görünürlük](../../arayuz/roller-ve-gorunurluk.md) sayfasında ayrıntılı olarak listelenmiştir.
 
 ![Roller sayfası](../../.gitbook/assets/ayarlar-roller.png)

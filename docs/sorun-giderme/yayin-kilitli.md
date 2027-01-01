@@ -1,5 +1,7 @@
 # Yayın kilitli kaldı
 
+[English](../../docs-en/sorun-giderme/yayin-kilitli.md)
+
 ## Belirti
 
 * Kanal sayfasında durum kartı uzun süredir **Yayınlama sürüyor** gösteriyor ve kilit şeridi kaybolmuyor.

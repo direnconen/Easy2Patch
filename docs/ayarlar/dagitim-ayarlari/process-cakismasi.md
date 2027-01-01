@@ -1,5 +1,7 @@
 # Process Çakışması
 
+[English](../../../docs-en/ayarlar/dagitim-ayarlari/process-cakismasi.md)
+
 **Ayarlar › Dağıtım Ayarları › Process Çakışması** sayfası, güncelleme sırasında ürünün process'i kullanıcının bilgisayarında çalışıyorsa ne yapılacağının **varsayılanını** belirler. Buradaki değerler, ürün düzeyinde özel ayarı olmayan tüm ürünlere ve SCCM ile Intune kanallarına uygulanır (WSUS'un ayrı ayarı vardır, aşağıda). Özel ayarı olan ürünlerde o ayar geçerlidir; bu sayfadaki değerler o ürünlere uygulanmaz. Kavramın genel anlatımı: [Process çakışması](../../yazilim-yonetimi/process-cakismasi.md).
 
 ![Process Çakışması ayarları](../../.gitbook/assets/ayarlar-process-cakismasi.png)

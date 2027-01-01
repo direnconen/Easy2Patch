@@ -1,5 +1,7 @@
 # Yavaşlık
 
+[English](../../docs-en/sorun-giderme/yavaslik.md)
+
 Easy2Patch ekranları gerçekçi veri hacimlerinde bir saniyenin altında açılacak şekilde tasarlanmıştır. Ekranlar belirgin şekilde yavaşsa aşağıdaki kontrolleri sırasıyla yapın.
 
 ## 1. Ayrıntılı günlükler kapalı mı?

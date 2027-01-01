@@ -1,5 +1,7 @@
 # Easy2Patch 3 ve eski 4.x sürümlerinden kalan SCCM uygulamaları
 
+[English](../../docs-en/yazilim-yonetimi/sccm-eski-uygulamalar.md)
+
 Easy2Patch 3'ten ya da damga öncesi 4.x sürümlerinden geçtiyseniz SCCM'de aynı ürün için daha önce oluşturulmuş uygulamalar bulunabilir. Easy2Patch bunları kendi uygulaması saymıyorsa aynı ürün için ikinci bir uygulama oluşturmak yerine yayını durdurur ve eşleştirmenizi ister. Bu sayfa nedenini, **Eşleşme adayları** penceresini ve mükerrerleri SCCM veritabanında nasıl listeleyeceğinizi anlatır.
 
 ## Neden yabancı görünür?
